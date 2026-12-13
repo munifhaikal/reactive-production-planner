@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% from "partials/ui.html" import num, rm, replan %}
+{% block title %}Order queue{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1 id="order-queue-title">Order queue</h1><p>Orders at risk come first.{% if tomorrow_day %} Day {{ tomorrow_day }} is a preview based on today’s plan and the orders known so far.{% endif %}</p></div>
+  <div class="actions">{{ replan(user) }}</div>
+</div>
+{% set risk = orders | selectattr('at_risk') | list %}
+<div class="tiles">
+  <div class="tile"><span>At risk of being late</span><b>{{ risk | length }}</b><small>of {{ orders | length }} open orders</small></div>
+  <div class="tile"><span>On track</span><b>{{ orders | length - risk | length }}</b><small>expected by the due day</small></div>
+  <div class="tile"><span>Rush orders</span><b>{{ orders | selectattr('rush') | list | length }}</b><small>open now</small></div>
+</div>
+<div class="card flush table-scroll" tabindex="0" role="region" aria-labelledby="order-queue-title">
+  <table>
+    <thead>
+      <tr>
+        <th>Order</th><th>Due</th><th>Expected finish</th><th>Progress by station</th><th class="col-wide">Today</th>
+        {% if tomorrow_day %}<th scope="col" class="col-wide">Tomorrow Preview (Day {{ tomorrow_day }})</th>{% endif %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for o in orders %}
+      <tr>
+        <td class="nowrap"><strong>{{ o.order_id }}</strong>{% if o.rush %} <span class="badge badge-bad">Rush</span>{% endif %}<div class="muted">{{ num(o.qty) }} × {{ o.product }}</div></td>
+        <td class="nowrap">Day {{ o.due }}<div class="muted" title="Penalty for each late day">RM {{ "{:,.0f}".format(o.penalty_per_day) }} a day</div></td>
+        <td style="min-width:165px;">
+          {% if o.at_risk %}<span class="badge badge-bad">{{ o.predicted_late_days }} day{{ '' if o.predicted_late_days == 1 else 's' }} late</span>{% else %}<span class="badge badge-ok">On track</span>{% endif %}
+          <span class="nowrap">{% if o.expected_finish_day %}Day {{ o.expected_finish_day }}{% else %}After the last day{% endif %}</span>
+          {% if o.risk_reason %}<div class="muted" style="margin-top:4px;">{{ o.risk_reason[0] | upper }}{{ o.risk_reason[1:] }}</div>{% endif %}
+        </td>
+        <td>
+          <div class="route">
+            {% for st in o.stages %}
+            <div class="{% if st.pct >= 100 %}done{% endif %}" title="{{ st.station }}: {{ st.done }} of {{ st.target }} done, {{ st.waiting }} waiting"><i><b style="width:{{ st.pct }}%"></b></i>{{ st.station }}</div>
+            {% endfor %}
+          </div>
+          <details style="margin-top:6px;"><summary>Pieces</summary>
+            {% for st in o.stages %}<div class="muted">{{ st.station }}: {{ num(st.done) }} of {{ num(st.target) }} done{% if st.waiting > 0 %}, {{ num(st.waiting) }} waiting{% endif %}</div>{% endfor %}
+          </details>
+        </td>
+        <td>{% if o.today_runs %}<div class="chips" style="margin:0;">{% for r in o.today_runs %}<span class="chip"><b>{{ r.station }}</b> {{ num(r.qty) }}</span>{% endfor %}</div>{% else %}<span class="muted">Waiting</span>{% endif %}</td>
+        {% if tomorrow_day %}
+        <td>{% if o.tomorrow_runs %}<div class="chips" style="margin:0;">{% for r in o.tomorrow_runs %}<span class="chip"><b>{{ r.station }}</b> {{ num(r.qty) }}</span>{% endfor %}</div>{% else %}<span class="muted">Nothing planned</span>{% endif %}</td>
+        {% endif %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

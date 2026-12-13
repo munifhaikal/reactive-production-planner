@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}Planner{% endblock %} | Kenari Electronics</title>
+  <script>
+    // Set the saved look before the page is drawn, so it never flashes.
+    (function () {
+      let t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      document.documentElement.dataset.theme = t === 'dark' ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="/static/styles.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body{% if user %} class="signed-in"{% endif %}>
+  <div id="header-container">
+    {% include "partials/header.html" %}
+  </div>
+  <main class="container" id="main-content">
+    {% block content %}{% endblock %}
+  </main>
+  <div class="toast" id="live-toast" role="status"></div>
+  <script>
+    const isDark = () => document.documentElement.dataset.theme === 'dark';
+    function markSwitch() {
+      document.querySelectorAll('[data-theme-switch]').forEach(b => b.setAttribute('aria-checked', isDark()));
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-theme-switch]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (err) {}
+      markSwitch();
+      document.dispatchEvent(new Event('themechange'));
+    });
+    markSwitch();
+    function showToast(msg) {
+      const el = document.getElementById('live-toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.style.display = 'block';
+      setTimeout(() => { el.style.display = 'none'; }, 3000);
+    }
+    async function postAction(url, bodyObj, isForm) {
+      const opts = { method: 'POST' };
+      if (isForm) {
+        const fd = new FormData();
+        for (const [k, v] of Object.entries(bodyObj || {})) fd.append(k, v);
+        opts.body = fd;
+      } else if (bodyObj) {
+        opts.headers = {'Content-Type': 'application/json'};
+        opts.body = JSON.stringify(bodyObj);
+      }
+      const res = await fetch(url, opts);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        showToast('Error: ' + (data.detail || res.status));
+        return null;
+      }
+      showToast('Saved');
+      setTimeout(() => window.location.reload(), 250);
+      return data;
+    }
+    // SSE live updates without manual polling (only when authenticated)
+    {% if user %}
+    if (document.getElementById('header-container')) {
+      const evtSource = new EventSource('/api/events');
+      evtSource.addEventListener('draft_updated', (e) => {
+        const d = JSON.parse(e.data);
+        showToast(`Plan v${d.version} is ready for Day ${d.day}`);
+        fetch('/partials/header').then(r => r.text()).then(html => {
+          const box = document.getElementById('header-container');
+          box.innerHTML = html;
+          markSwitch();
+          const here = box.querySelector(`.nav-tabs a[href="${location.pathname}"]`);
+          if (here) { here.classList.add('active'); here.setAttribute('aria-current', 'page'); }
+        });
+      });
+      evtSource.addEventListener('clock_update', (e) => {
+        const c = JSON.parse(e.data);
+        const cd = document.getElementById('hdr-countdown');
+        if (cd && c.seconds_left_in_day !== null && c.seconds_left_in_day !== undefined) {
+          cd.textContent = c.seconds_left_in_day + ' s left';
+        }
+      });
+      evtSource.addEventListener('submission_update', () => {
+        showToast('Plan submitted');
+        setTimeout(() => window.location.reload(), 300);
+      });
+    }
+    {% endif %}
+  </script>
+</body>
+</html>

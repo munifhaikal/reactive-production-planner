@@ -1,0 +1,1223 @@
+{
+ "name": "practice1",
+ "seed": 1,
+ "days": 25,
+ "severity": 1,
+ "calendar": {
+  "1": "Mon 07 Dec 2026",
+  "2": "Tue 08 Dec 2026",
+  "3": "Wed 09 Dec 2026",
+  "4": "Thu 10 Dec 2026",
+  "5": "Fri 11 Dec 2026",
+  "6": "Mon 14 Dec 2026",
+  "7": "Tue 15 Dec 2026",
+  "8": "Wed 16 Dec 2026",
+  "9": "Thu 17 Dec 2026",
+  "10": "Fri 18 Dec 2026",
+  "11": "Mon 21 Dec 2026",
+  "12": "Tue 22 Dec 2026",
+  "13": "Wed 23 Dec 2026",
+  "14": "Thu 24 Dec 2026",
+  "15": "Fri 25 Dec 2026",
+  "16": "Mon 28 Dec 2026",
+  "17": "Tue 29 Dec 2026",
+  "18": "Wed 30 Dec 2026",
+  "19": "Thu 31 Dec 2026",
+  "20": "Fri 01 Jan 2027",
+  "21": "Mon 04 Jan 2027",
+  "22": "Tue 05 Jan 2027",
+  "23": "Wed 06 Jan 2027",
+  "24": "Thu 07 Jan 2027",
+  "25": "Fri 08 Jan 2027"
+ },
+ "orders": [
+  {
+   "id": "O0001",
+   "product": "PM400",
+   "qty": 160,
+   "due": 5,
+   "penalty": 250,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Aurora Metering Sdn Bhd"
+  },
+  {
+   "id": "O0002",
+   "product": "PS510",
+   "qty": 420,
+   "due": 10,
+   "penalty": 300,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Orion Appliance Sdn Bhd"
+  },
+  {
+   "id": "O0003",
+   "product": "SB100",
+   "qty": 130,
+   "due": 6,
+   "penalty": 300,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Bayu Controls"
+  },
+  {
+   "id": "O0004",
+   "product": "PS510",
+   "qty": 120,
+   "due": 12,
+   "penalty": 300,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Teguh Power Systems"
+  },
+  {
+   "id": "O0005",
+   "product": "PM400",
+   "qty": 180,
+   "due": 6,
+   "penalty": 250,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Aurora Metering Sdn Bhd"
+  },
+  {
+   "id": "O0006",
+   "product": "SA700",
+   "qty": 460,
+   "due": 3,
+   "penalty": 150,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Bayu Controls"
+  },
+  {
+   "id": "O0007",
+   "product": "SM900",
+   "qty": 130,
+   "due": 6,
+   "penalty": 200,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Orion Appliance Sdn Bhd"
+  },
+  {
+   "id": "O0008",
+   "product": "SM900",
+   "qty": 470,
+   "due": 10,
+   "penalty": 200,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Teguh Power Systems"
+  },
+  {
+   "id": "O0009",
+   "product": "RC500",
+   "qty": 410,
+   "due": 6,
+   "penalty": 250,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Aurora Metering Sdn Bhd"
+  },
+  {
+   "id": "O0010",
+   "product": "CB800",
+   "qty": 470,
+   "due": 9,
+   "penalty": 150,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Nusa Smart Home"
+  },
+  {
+   "id": "O0011",
+   "product": "SB100",
+   "qty": 330,
+   "due": 7,
+   "penalty": 300,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Lumen Retail Tech"
+  },
+  {
+   "id": "O0012",
+   "product": "GW300",
+   "qty": 490,
+   "due": 6,
+   "penalty": 300,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Orion Appliance Sdn Bhd"
+  },
+  {
+   "id": "O0013",
+   "product": "GW300",
+   "qty": 140,
+   "due": 11,
+   "penalty": 300,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Nusa Smart Home"
+  },
+  {
+   "id": "O0014",
+   "product": "GW300",
+   "qty": 230,
+   "due": 9,
+   "penalty": 250,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Lumen Retail Tech"
+  },
+  {
+   "id": "O0015",
+   "product": "SB100",
+   "qty": 440,
+   "due": 8,
+   "penalty": 150,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Orion Appliance Sdn Bhd"
+  },
+  {
+   "id": "O0016",
+   "product": "MC310",
+   "qty": 370,
+   "due": 5,
+   "penalty": 250,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Bayu Controls"
+  },
+  {
+   "id": "O0017",
+   "product": "MC310",
+   "qty": 310,
+   "due": 3,
+   "penalty": 300,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Sinar Grid Services"
+  },
+  {
+   "id": "O0018",
+   "product": "SB100",
+   "qty": 260,
+   "due": 5,
+   "penalty": 150,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Orion Appliance Sdn Bhd"
+  },
+  {
+   "id": "O0019",
+   "product": "MC310",
+   "qty": 470,
+   "due": 6,
+   "penalty": 200,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Bayu Controls"
+  },
+  {
+   "id": "O0020",
+   "product": "GW300",
+   "qty": 480,
+   "due": 11,
+   "penalty": 250,
+   "received_day": 0,
+   "rush": false,
+   "customer": "Bayu Controls"
+  }
+ ],
+ "stock": {
+  "PCB-A": 187,
+  "IC-MCU1": 293,
+  "CAP-KIT": 1874,
+  "RES-KIT": 2094,
+  "SOLDER-PASTE": 16,
+  "PCB-B": 277,
+  "IC-SENS": 212,
+  "LABEL": 1839,
+  "PCB-C": 322,
+  "IC-PWR": 1177,
+  "LED-STR": 252,
+  "ENCL-S": 246,
+  "CARTON-S": 2515,
+  "PCB-D": 365,
+  "IC-MCU2": 257,
+  "IC-WIFI": 602,
+  "CONN-A": 1399,
+  "HEATSINK": 829,
+  "SOLDER-BAR": 33,
+  "ENCL-M": 1192,
+  "PCB-E": 238,
+  "CONN-B": 664,
+  "XFMR-S": 330,
+  "PCB-F": 299,
+  "XFMR-L": 509,
+  "ENCL-L": 659,
+  "CARTON-L": 497,
+  "PCB-G": 235,
+  "RELAY-12V": 1224,
+  "PCB-H": 181,
+  "CABLE-A": 719,
+  "PCB-I": 157,
+  "PCB-J": 328,
+  "DISPLAY": 96,
+  "IC-WIFI2": 0
+ },
+ "pos": [
+  {
+   "id": "PO9001",
+   "material": "CAP-KIT",
+   "supplier": "KLTRADE",
+   "qty": 1600,
+   "arrival": 6
+  },
+  {
+   "id": "PO9002",
+   "material": "SOLDER-PASTE",
+   "supplier": "KLTRADE",
+   "qty": 100,
+   "arrival": 3
+  },
+  {
+   "id": "PO9003",
+   "material": "PCB-B",
+   "supplier": "KLTRADE",
+   "qty": 200,
+   "arrival": 8
+  },
+  {
+   "id": "PO9004",
+   "material": "IC-SENS",
+   "supplier": "KLTRADE",
+   "qty": 200,
+   "arrival": 7
+  },
+  {
+   "id": "PO9005",
+   "material": "IC-PWR",
+   "supplier": "KLTRADE",
+   "qty": 700,
+   "arrival": 8
+  },
+  {
+   "id": "PO9006",
+   "material": "LED-STR",
+   "supplier": "KLTRADE",
+   "qty": 500,
+   "arrival": 7
+  },
+  {
+   "id": "PO9007",
+   "material": "PCB-D",
+   "supplier": "KLTRADE",
+   "qty": 300,
+   "arrival": 6
+  },
+  {
+   "id": "PO9008",
+   "material": "IC-WIFI",
+   "supplier": "PACIFIC-ASIA",
+   "qty": 1000,
+   "arrival": 6
+  },
+  {
+   "id": "PO9009",
+   "material": "CONN-A",
+   "supplier": "KLTRADE",
+   "qty": 800,
+   "arrival": 4
+  },
+  {
+   "id": "PO9010",
+   "material": "PCB-E",
+   "supplier": "KLTRADE",
+   "qty": 200,
+   "arrival": 6
+  },
+  {
+   "id": "PO9011",
+   "material": "XFMR-S",
+   "supplier": "KLTRADE",
+   "qty": 200,
+   "arrival": 2
+  },
+  {
+   "id": "PO9012",
+   "material": "XFMR-L",
+   "supplier": "KLTRADE",
+   "qty": 400,
+   "arrival": 5
+  },
+  {
+   "id": "PO9013",
+   "material": "CARTON-L",
+   "supplier": "KLTRADE",
+   "qty": 400,
+   "arrival": 4
+  },
+  {
+   "id": "PO9014",
+   "material": "DISPLAY",
+   "supplier": "PACIFIC-ASIA",
+   "qty": 500,
+   "arrival": 5
+  }
+ ],
+ "events": [
+  {
+   "id": "E001",
+   "type": "new_order",
+   "announce_day": 1,
+   "order": {
+    "id": "O0021",
+    "product": "GW300",
+    "qty": 440,
+    "due": 6,
+    "penalty": 200,
+    "received_day": 1,
+    "rush": false,
+    "customer": "Lumen Retail Tech"
+   }
+  },
+  {
+   "id": "E002",
+   "type": "new_order",
+   "announce_day": 1,
+   "order": {
+    "id": "O0022",
+    "product": "GW300",
+    "qty": 150,
+    "due": 9,
+    "penalty": 300,
+    "received_day": 1,
+    "rush": false,
+    "customer": "Orion Appliance Sdn Bhd"
+   }
+  },
+  {
+   "id": "E003",
+   "type": "new_order",
+   "announce_day": 2,
+   "order": {
+    "id": "O0023",
+    "product": "SM900",
+    "qty": 380,
+    "due": 10,
+    "penalty": 300,
+    "received_day": 2,
+    "rush": false,
+    "customer": "Orion Appliance Sdn Bhd"
+   }
+  },
+  {
+   "id": "E004",
+   "type": "new_order",
+   "announce_day": 2,
+   "order": {
+    "id": "O0024",
+    "product": "GW300",
+    "qty": 120,
+    "due": 12,
+    "penalty": 250,
+    "received_day": 2,
+    "rush": false,
+    "customer": "Bayu Controls"
+   }
+  },
+  {
+   "id": "E005",
+   "type": "new_order",
+   "announce_day": 3,
+   "order": {
+    "id": "O0025",
+    "product": "RC500",
+    "qty": 470,
+    "due": 11,
+    "penalty": 200,
+    "received_day": 3,
+    "rush": false,
+    "customer": "Orion Appliance Sdn Bhd"
+   }
+  },
+  {
+   "id": "E006",
+   "type": "new_order",
+   "announce_day": 4,
+   "order": {
+    "id": "O0026",
+    "product": "SA700",
+    "qty": 160,
+    "due": 13,
+    "penalty": 150,
+    "received_day": 4,
+    "rush": false,
+    "customer": "Orion Appliance Sdn Bhd"
+   }
+  },
+  {
+   "id": "E007",
+   "type": "new_order",
+   "announce_day": 5,
+   "order": {
+    "id": "O0027",
+    "product": "SA700",
+    "qty": 290,
+    "due": 17,
+    "penalty": 200,
+    "received_day": 5,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E008",
+   "type": "new_order",
+   "announce_day": 6,
+   "order": {
+    "id": "O0028",
+    "product": "GW300",
+    "qty": 160,
+    "due": 13,
+    "penalty": 200,
+    "received_day": 6,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E009",
+   "type": "new_order",
+   "announce_day": 7,
+   "order": {
+    "id": "O0029",
+    "product": "RC500",
+    "qty": 300,
+    "due": 14,
+    "penalty": 300,
+    "received_day": 7,
+    "rush": false,
+    "customer": "Sinar Grid Services"
+   }
+  },
+  {
+   "id": "E010",
+   "type": "new_order",
+   "announce_day": 7,
+   "order": {
+    "id": "O0030",
+    "product": "MC310",
+    "qty": 190,
+    "due": 17,
+    "penalty": 150,
+    "received_day": 7,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E011",
+   "type": "new_order",
+   "announce_day": 8,
+   "order": {
+    "id": "O0031",
+    "product": "GW300",
+    "qty": 240,
+    "due": 18,
+    "penalty": 250,
+    "received_day": 8,
+    "rush": false,
+    "customer": "Aurora Metering Sdn Bhd"
+   }
+  },
+  {
+   "id": "E012",
+   "type": "new_order",
+   "announce_day": 8,
+   "order": {
+    "id": "O0032",
+    "product": "SM900",
+    "qty": 440,
+    "due": 17,
+    "penalty": 200,
+    "received_day": 8,
+    "rush": false,
+    "customer": "Lumen Retail Tech"
+   }
+  },
+  {
+   "id": "E013",
+   "type": "new_order",
+   "announce_day": 8,
+   "order": {
+    "id": "O0033",
+    "product": "CB800",
+    "qty": 130,
+    "due": 19,
+    "penalty": 200,
+    "received_day": 8,
+    "rush": false,
+    "customer": "Aurora Metering Sdn Bhd"
+   }
+  },
+  {
+   "id": "E014",
+   "type": "new_order",
+   "announce_day": 9,
+   "order": {
+    "id": "O0034",
+    "product": "SA700",
+    "qty": 220,
+    "due": 16,
+    "penalty": 300,
+    "received_day": 9,
+    "rush": false,
+    "customer": "Sinar Grid Services"
+   }
+  },
+  {
+   "id": "E015",
+   "type": "new_order",
+   "announce_day": 9,
+   "order": {
+    "id": "O0035",
+    "product": "PM400",
+    "qty": 260,
+    "due": 20,
+    "penalty": 300,
+    "received_day": 9,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E016",
+   "type": "new_order",
+   "announce_day": 9,
+   "order": {
+    "id": "O0036",
+    "product": "GW300",
+    "qty": 480,
+    "due": 14,
+    "penalty": 250,
+    "received_day": 9,
+    "rush": false,
+    "customer": "Sinar Grid Services"
+   }
+  },
+  {
+   "id": "E017",
+   "type": "new_order",
+   "announce_day": 10,
+   "order": {
+    "id": "O0037",
+    "product": "PS510",
+    "qty": 200,
+    "due": 15,
+    "penalty": 200,
+    "received_day": 10,
+    "rush": false,
+    "customer": "Aurora Metering Sdn Bhd"
+   }
+  },
+  {
+   "id": "E018",
+   "type": "new_order",
+   "announce_day": 10,
+   "order": {
+    "id": "O0038",
+    "product": "SA700",
+    "qty": 160,
+    "due": 19,
+    "penalty": 250,
+    "received_day": 10,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E019",
+   "type": "new_order",
+   "announce_day": 10,
+   "order": {
+    "id": "O0039",
+    "product": "GW300",
+    "qty": 280,
+    "due": 17,
+    "penalty": 200,
+    "received_day": 10,
+    "rush": false,
+    "customer": "Aurora Metering Sdn Bhd"
+   }
+  },
+  {
+   "id": "E020",
+   "type": "new_order",
+   "announce_day": 11,
+   "order": {
+    "id": "O0040",
+    "product": "SM900",
+    "qty": 480,
+    "due": 19,
+    "penalty": 300,
+    "received_day": 11,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E021",
+   "type": "new_order",
+   "announce_day": 12,
+   "order": {
+    "id": "O0041",
+    "product": "LD200",
+    "qty": 180,
+    "due": 23,
+    "penalty": 200,
+    "received_day": 12,
+    "rush": false,
+    "customer": "Lumen Retail Tech"
+   }
+  },
+  {
+   "id": "E022",
+   "type": "new_order",
+   "announce_day": 13,
+   "order": {
+    "id": "O0042",
+    "product": "MC310",
+    "qty": 360,
+    "due": 21,
+    "penalty": 250,
+    "received_day": 13,
+    "rush": false,
+    "customer": "Lumen Retail Tech"
+   }
+  },
+  {
+   "id": "E023",
+   "type": "new_order",
+   "announce_day": 13,
+   "order": {
+    "id": "O0043",
+    "product": "SA700",
+    "qty": 510,
+    "due": 25,
+    "penalty": 300,
+    "received_day": 13,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E024",
+   "type": "new_order",
+   "announce_day": 13,
+   "order": {
+    "id": "O0044",
+    "product": "SB100",
+    "qty": 320,
+    "due": 18,
+    "penalty": 200,
+    "received_day": 13,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E025",
+   "type": "new_order",
+   "announce_day": 14,
+   "order": {
+    "id": "O0045",
+    "product": "LD200",
+    "qty": 180,
+    "due": 22,
+    "penalty": 300,
+    "received_day": 14,
+    "rush": false,
+    "customer": "Lumen Retail Tech"
+   }
+  },
+  {
+   "id": "E026",
+   "type": "new_order",
+   "announce_day": 14,
+   "order": {
+    "id": "O0046",
+    "product": "SM900",
+    "qty": 460,
+    "due": 24,
+    "penalty": 300,
+    "received_day": 14,
+    "rush": false,
+    "customer": "Orion Appliance Sdn Bhd"
+   }
+  },
+  {
+   "id": "E027",
+   "type": "new_order",
+   "announce_day": 14,
+   "order": {
+    "id": "O0047",
+    "product": "SA700",
+    "qty": 140,
+    "due": 22,
+    "penalty": 150,
+    "received_day": 14,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E028",
+   "type": "new_order",
+   "announce_day": 15,
+   "order": {
+    "id": "O0048",
+    "product": "SM900",
+    "qty": 250,
+    "due": 22,
+    "penalty": 250,
+    "received_day": 15,
+    "rush": false,
+    "customer": "Orion Appliance Sdn Bhd"
+   }
+  },
+  {
+   "id": "E029",
+   "type": "new_order",
+   "announce_day": 15,
+   "order": {
+    "id": "O0049",
+    "product": "PM400",
+    "qty": 280,
+    "due": 25,
+    "penalty": 250,
+    "received_day": 15,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E030",
+   "type": "new_order",
+   "announce_day": 16,
+   "order": {
+    "id": "O0050",
+    "product": "LD200",
+    "qty": 500,
+    "due": 22,
+    "penalty": 300,
+    "received_day": 16,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E031",
+   "type": "new_order",
+   "announce_day": 16,
+   "order": {
+    "id": "O0051",
+    "product": "GW300",
+    "qty": 380,
+    "due": 22,
+    "penalty": 150,
+    "received_day": 16,
+    "rush": false,
+    "customer": "Bayu Controls"
+   }
+  },
+  {
+   "id": "E032",
+   "type": "new_order",
+   "announce_day": 17,
+   "order": {
+    "id": "O0052",
+    "product": "GW300",
+    "qty": 510,
+    "due": 24,
+    "penalty": 300,
+    "received_day": 17,
+    "rush": false,
+    "customer": "Aurora Metering Sdn Bhd"
+   }
+  },
+  {
+   "id": "E033",
+   "type": "new_order",
+   "announce_day": 17,
+   "order": {
+    "id": "O0053",
+    "product": "PM400",
+    "qty": 290,
+    "due": 25,
+    "penalty": 250,
+    "received_day": 17,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E034",
+   "type": "new_order",
+   "announce_day": 18,
+   "order": {
+    "id": "O0054",
+    "product": "SM900",
+    "qty": 180,
+    "due": 30,
+    "penalty": 150,
+    "received_day": 18,
+    "rush": false,
+    "customer": "Orion Appliance Sdn Bhd"
+   }
+  },
+  {
+   "id": "E035",
+   "type": "new_order",
+   "announce_day": 19,
+   "order": {
+    "id": "O0055",
+    "product": "PM400",
+    "qty": 120,
+    "due": 24,
+    "penalty": 150,
+    "received_day": 19,
+    "rush": false,
+    "customer": "Bayu Controls"
+   }
+  },
+  {
+   "id": "E036",
+   "type": "new_order",
+   "announce_day": 19,
+   "order": {
+    "id": "O0056",
+    "product": "CB800",
+    "qty": 140,
+    "due": 25,
+    "penalty": 200,
+    "received_day": 19,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E037",
+   "type": "new_order",
+   "announce_day": 20,
+   "order": {
+    "id": "O0057",
+    "product": "SB100",
+    "qty": 220,
+    "due": 27,
+    "penalty": 200,
+    "received_day": 20,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E038",
+   "type": "new_order",
+   "announce_day": 20,
+   "order": {
+    "id": "O0058",
+    "product": "GW300",
+    "qty": 360,
+    "due": 26,
+    "penalty": 250,
+    "received_day": 20,
+    "rush": false,
+    "customer": "Lumen Retail Tech"
+   }
+  },
+  {
+   "id": "E039",
+   "type": "new_order",
+   "announce_day": 20,
+   "order": {
+    "id": "O0059",
+    "product": "PS510",
+    "qty": 320,
+    "due": 29,
+    "penalty": 150,
+    "received_day": 20,
+    "rush": false,
+    "customer": "Nusa Smart Home"
+   }
+  },
+  {
+   "id": "E040",
+   "type": "new_order",
+   "announce_day": 21,
+   "order": {
+    "id": "O0060",
+    "product": "SA700",
+    "qty": 300,
+    "due": 26,
+    "penalty": 250,
+    "received_day": 21,
+    "rush": false,
+    "customer": "Bayu Controls"
+   }
+  },
+  {
+   "id": "E041",
+   "type": "new_order",
+   "announce_day": 21,
+   "order": {
+    "id": "O0061",
+    "product": "GW300",
+    "qty": 160,
+    "due": 32,
+    "penalty": 150,
+    "received_day": 21,
+    "rush": false,
+    "customer": "Teguh Power Systems"
+   }
+  },
+  {
+   "id": "E042",
+   "type": "new_order",
+   "announce_day": 6,
+   "order": {
+    "id": "O0062",
+    "product": "PS510",
+    "qty": 590,
+    "due": 8,
+    "penalty": 1500,
+    "received_day": 6,
+    "rush": true,
+    "customer": "Orion Appliance Sdn Bhd"
+   },
+   "message": {
+    "text": "Sales: Orion Appliance Sdn Bhd very angry, line down. 590 PS510 must ship Day 8 (Wed 16 Dec). O0062 created, priority HIGH.",
+    "from": "Sales desk",
+    "channel": "WhatsApp"
+   }
+  },
+  {
+   "id": "E043",
+   "type": "new_order",
+   "announce_day": 7,
+   "order": {
+    "id": "O0063",
+    "product": "LD200",
+    "qty": 360,
+    "due": 10,
+    "penalty": 1000,
+    "received_day": 7,
+    "rush": true,
+    "customer": "Teguh Power Systems"
+   },
+   "message": {
+    "text": "URGENT from Teguh Power Systems: need 360 pcs LED driver (LD200) by Day 10 (Fri 18 Dec). Order O0063 keyed in. Boleh squeeze in? Penalty is heavy if late.",
+    "from": "Sales desk",
+    "channel": "WhatsApp"
+   }
+  },
+  {
+   "id": "E044",
+   "type": "new_order",
+   "announce_day": 17,
+   "order": {
+    "id": "O0064",
+    "product": "SB100",
+    "qty": 430,
+    "due": 19,
+    "penalty": 1200,
+    "received_day": 17,
+    "rush": true,
+    "customer": "Aurora Metering Sdn Bhd"
+   },
+   "message": {
+    "text": "Sales: Aurora Metering Sdn Bhd very angry, line down. 430 SB100 must ship Day 19 (Thu 31 Dec). O0064 created, priority HIGH.",
+    "from": "Sales desk",
+    "channel": "WhatsApp"
+   }
+  },
+  {
+   "id": "E045",
+   "type": "change_order",
+   "announce_day": 6,
+   "order_id": "O0008",
+   "qty": 280,
+   "message": {
+    "text": "Teguh Power Systems reduce O0008 (SM900) from 470 to 280 pcs. Same due date.",
+    "from": "Sales desk",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E046",
+   "type": "breakdown",
+   "announce_day": 6,
+   "station": "S2",
+   "loss": {
+    "6": 480,
+    "7": 480,
+    "8": 240
+   },
+   "est_days": 2,
+   "message": {
+    "text": "S2 reflow oven: heater zone 3 fault overnight. Technician thinks about 2 days, waiting for spare part from supplier. Will update. Oven is DOWN.",
+    "from": "Maintenance",
+    "channel": "MES alert"
+   }
+  },
+  {
+   "id": "E047",
+   "type": "breakdown",
+   "announce_day": 12,
+   "station": "S5",
+   "loss": {
+    "11": 360
+   },
+   "est_days": 0,
+   "message": {
+    "text": "FYI yesterday ~2pm FCT tester #2 went offline, we lost around 6 hours of test capacity. Already fixed this morning.",
+    "from": "Test supervisor",
+    "channel": "WhatsApp"
+   }
+  },
+  {
+   "id": "E048",
+   "type": "breakdown",
+   "announce_day": 15,
+   "station": "S4",
+   "loss": {
+    "15": 240,
+    "16": 240,
+    "17": 240
+   },
+   "est_days": 3,
+   "message": {
+    "text": "Wave solder pump running weak, only half capacity for the next 3 days until the new pump arrives (maybe).",
+    "from": "Maintenance",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E049",
+   "type": "bom_change",
+   "announce_day": 8,
+   "product": "GW300",
+   "effective_day": 14,
+   "remove": {
+    "material": "IC-WIFI"
+   },
+   "add": {
+    "material": "IC-WIFI2",
+    "qty": 1,
+    "station": "S1"
+   },
+   "message": {
+    "text": "ECN-041: for GW300, replace IC-WIFI with IC-WIFI2 (supplier EOL). Effective production Day 14 (Thu 24 Dec). Use up old IC-WIFI stock before then. IC-WIFI2 lead time is long, order early.",
+    "from": "Engineering",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E050",
+   "type": "bom_change",
+   "announce_day": 10,
+   "product": "MC310",
+   "effective_day": 12,
+   "remove": {
+    "material": "IC-PWR"
+   },
+   "add": {
+    "material": "IC-PWR",
+    "qty": 3,
+    "station": "S1"
+   },
+   "message": {
+    "text": "ECN-042: MC310 now needs 3 x IC-PWR per unit (was 2) after thermal test, from Day 12 (Tue 22 Dec) onwards.",
+    "from": "Engineering",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E051",
+   "type": "supplier_delay",
+   "announce_day": 5,
+   "supplier": "PACIFIC-ASIA",
+   "arr_from": 6,
+   "arr_to": 10,
+   "delay_days": 3,
+   "message": {
+    "text": "Pacific Asia Components: due to port congestion in Port Klang, all shipments scheduled to arrive Day 6 (Mon 14 Dec) to Day 10 (Fri 18 Dec) are delayed by about 3 working days.",
+    "from": "Purchasing inbox",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E052",
+   "type": "supplier_delay",
+   "announce_day": 13,
+   "supplier": "PACIFIC-ASIA",
+   "arr_from": 14,
+   "arr_to": 20,
+   "delay_days": 5,
+   "message": {
+    "text": "Pacific Asia: vessel omission, containers arriving between Day 14-20 slip roughly a week (5 working days). Sorry for the inconvenience.",
+    "from": "Purchasing inbox",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E053",
+   "type": "supplier_delay",
+   "announce_day": 9,
+   "supplier": "KLTRADE",
+   "arr_from": 9,
+   "arr_to": 12,
+   "delay_days": 2,
+   "message": {
+    "text": "KL Trade: our delivery truck broke down, deliveries for Day 9-12 pushed 2 days.",
+    "from": "Purchasing inbox",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E054",
+   "type": "quality_hold",
+   "announce_day": 10,
+   "material": "IC-MCU2",
+   "qty": 400,
+   "day": 10,
+   "message": {
+    "text": "QA: incoming lot of IC-MCU2 failed inspection, 400 pcs quarantined from stock today. Supplier to replace.",
+    "from": "QA",
+    "channel": "Email"
+   }
+  },
+  {
+   "id": "E055",
+   "type": "yield_drop",
+   "announce_day": 8,
+   "station": "S5",
+   "product": "GW300",
+   "scrap": 0.08,
+   "days": [
+    8,
+    9,
+    10
+   ],
+   "message": {
+    "text": "Test: GW300 FCT yield dropping to about 92% due to a firmware issue. Expect 3 days (Day 8-10).",
+    "from": "Test supervisor",
+    "channel": "WhatsApp"
+   }
+  }
+ ]
+}

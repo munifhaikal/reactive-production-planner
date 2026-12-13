@@ -1,0 +1,41 @@
+day,station,downtime_hours,cause
+-1,S6,4,pump
+-49,S5,2,stencil cleaner
+-40,S5,1,heater fault
+-17,S4,1,software
+-54,S6,2,heater fault
+-37,S4,4,conveyor
+-5,S2,1,software
+-51,S5,4,software
+-24,S4,2,software
+-18,S1,4,feeder jam
+-47,S4,4,pump
+-12,S2,2,stencil cleaner
+-22,S6,1,stencil cleaner
+-56,S2,1,feeder jam
+-37,S4,2,heater fault
+-51,S3,16,feeder jam
+-22,S3,2,feeder jam
+0,S2,1,conveyor
+-43,S4,1,software
+-21,S1,8,conveyor
+-59,S6,8,stencil cleaner
+-47,S3,6,pump
+-36,S2,8,software
+-4,S2,2,pump
+-7,S5,6,feeder jam
+-33,S2,6,conveyor
+-3,S3,8,heater fault
+-14,S2,4,pump
+-9,S6,2,heater fault
+-24,S6,16,heater fault
+-48,S1,2,feeder jam
+-4,S4,1,heater fault
+-54,S2,1,conveyor
+-54,S1,1,heater fault
+-54,S1,16,software
+-1,S3,4,software
+-36,S2,6,pump
+-21,S1,6,conveyor
+-29,S2,8,pump
+-39,S1,4,conveyor

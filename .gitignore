@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+
+# Secrets & local config
+.env
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# START.bat
+.tools/
+start_logs/
+/data/

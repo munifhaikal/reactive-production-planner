@@ -1,0 +1,7 @@
+{# Shared display helpers. #}
+{% macro num(v) %}{% if v is none %}-{% elif (v|round(1)) != (v|round) and v < 1000 %}{{ "{:,.1f}".format(v) }}{% else %}{{ "{:,.0f}".format(v) }}{% endif %}{% endmacro %}
+{% macro rm(v) %}RM {{ "{:,.2f}".format(v) }}{% endmacro %}
+{% macro replan(user, primary=False) %}{% if user.role in ('planner', 'approver') %}<button class="btn" onclick="postAction('/api/replan')">Replan now</button>{% endif %}{% endmacro %}
+{% macro station_status(s) %}{% if s == 'UP' %}<span class="badge badge-ok">Running</span>{% elif s == 'DEGRADED' %}<span class="badge badge-warn">Reduced</span>{% else %}<span class="badge badge-bad">Down</span>{% endif %}{% endmacro %}
+{% macro theme_switch() %}<button type="button" class="theme-switch" role="switch" aria-checked="false" data-theme-switch><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>Dark mode<span class="knob" aria-hidden="true"></span></button>{% endmacro %}
+{% macro plain(v) %}{{ (v|string).replace('_', ' ')|capitalize }}{% endmacro %}

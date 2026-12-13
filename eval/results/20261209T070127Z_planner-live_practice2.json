@@ -1,0 +1,6682 @@
+{
+  "timestamp": "20261209T070127Z",
+  "client": "planner-live",
+  "scenario": "practice2.json",
+  "mode": "manual",
+  "report": {
+    "cost": {
+      "expedite": 23750.0,
+      "holding": 2450.31,
+      "late_penalty": 8150.0,
+      "obsolete": 0,
+      "overtime": 900.0,
+      "waste": 0.0
+    },
+    "day": 26,
+    "kpi": {
+      "idle_minutes_lost": 0,
+      "late_days": 34,
+      "on_time": 53,
+      "on_time_pct": 85.5,
+      "open_orders": 2,
+      "orders_done": 60,
+      "orders_total": 62,
+      "shortage_events": 0,
+      "shortage_units": 0
+    },
+    "scenario": "practice2",
+    "total_cost": 35250.31
+  },
+  "day_logs": [
+    {
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.6
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.7
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 437.1
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 374.4
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.4
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 350.1
+        }
+      },
+      "cost_so_far": 16522.22,
+      "day": 1,
+      "purchases": [
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "CABLE-A",
+          "po": "PO0008",
+          "qty": 2700,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "CAP-KIT",
+          "po": "PO0009",
+          "qty": 10500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0010",
+          "qty": 1500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "CARTON-S",
+          "po": "PO0011",
+          "qty": 10600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "CONN-A",
+          "po": "PO0012",
+          "qty": 5400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "CONN-B",
+          "po": "PO0013",
+          "qty": 4600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 3,
+          "expedite": true,
+          "material": "DISPLAY",
+          "po": "PO0014",
+          "qty": 1500,
+          "supplier": "PACIFIC-ASIA"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "DISPLAY",
+          "po": "PO0015",
+          "qty": 1500,
+          "supplier": "PACIFIC-ASIA"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "ENCL-L",
+          "po": "PO0016",
+          "qty": 2500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "ENCL-M",
+          "po": "PO0017",
+          "qty": 4000,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "ENCL-S",
+          "po": "PO0018",
+          "qty": 5300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "HEATSINK",
+          "po": "PO0019",
+          "qty": 3500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "IC-MCU1",
+          "po": "PO0020",
+          "qty": 4800,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "IC-MCU2",
+          "po": "PO0021",
+          "qty": 4500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "IC-PWR",
+          "po": "PO0022",
+          "qty": 5200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "IC-SENS",
+          "po": "PO0023",
+          "qty": 1400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 3,
+          "expedite": true,
+          "material": "IC-WIFI",
+          "po": "PO0024",
+          "qty": 1500,
+          "supplier": "PACIFIC-ASIA"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "IC-WIFI",
+          "po": "PO0025",
+          "qty": 5500,
+          "supplier": "PACIFIC-ASIA"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "LABEL",
+          "po": "PO0026",
+          "qty": 11700,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "LED-STR",
+          "po": "PO0027",
+          "qty": 5300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-A",
+          "po": "PO0028",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-B",
+          "po": "PO0029",
+          "qty": 1600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-C",
+          "po": "PO0030",
+          "qty": 3300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-D",
+          "po": "PO0031",
+          "qty": 2400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-E",
+          "po": "PO0032",
+          "qty": 1900,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-F",
+          "po": "PO0033",
+          "qty": 1200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-G",
+          "po": "PO0034",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-H",
+          "po": "PO0035",
+          "qty": 1100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-I",
+          "po": "PO0036",
+          "qty": 700,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "PCB-J",
+          "po": "PO0037",
+          "qty": 2800,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "RELAY-12V",
+          "po": "PO0038",
+          "qty": 900,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "RES-KIT",
+          "po": "PO0039",
+          "qty": 12000,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "SOLDER-BAR",
+          "po": "PO0040",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "XFMR-L",
+          "po": "PO0041",
+          "qty": 2100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 4,
+          "expedite": false,
+          "material": "XFMR-S",
+          "po": "PO0042",
+          "qty": 1400,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 200,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 201,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 155,
+          "limited_by": null,
+          "order": "O0020",
+          "requested": 156,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 179,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 180,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 85,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 85,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 147,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 148,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 78,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 78,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 199,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 200,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 154,
+          "limited_by": null,
+          "order": "O0020",
+          "requested": 155,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 178,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 179,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 85,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 85,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 93,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 93,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 101,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 102,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 93,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 93,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 279,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 280,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 31,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 31,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 100,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 101,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 92,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 92,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 93,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 93,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 278,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 279,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 31,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 31,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 197,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 199,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 197,
+          "limited_by": null,
+          "order": "O0012",
+          "requested": 199,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 152,
+          "limited_by": null,
+          "order": "O0020",
+          "requested": 154,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 176,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 178,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 84,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 85,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 99,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 100,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 50,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 51,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0012",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 151,
+          "limited_by": null,
+          "order": "O0020",
+          "requested": 152,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 175,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 176,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 84,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 84,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 99,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 99,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 50,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 50,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "SOLDER-PASTE",
+          "po": "PO9003",
+          "qty": 100
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 212.4
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 365.1
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 335.6
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 276.6
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.3
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 364.4
+        }
+      },
+      "cost_so_far": 16539.99,
+      "day": 2,
+      "purchases": [],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 61,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 61,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 213,
+          "limited_by": null,
+          "order": "O0007",
+          "requested": 214,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 138,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 139,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 212,
+          "limited_by": null,
+          "order": "O0007",
+          "requested": 213,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 114,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 115,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 211,
+          "limited_by": null,
+          "order": "O0007",
+          "requested": 212,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 113,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 114,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 210,
+          "limited_by": null,
+          "order": "O0007",
+          "requested": 211,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 55,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 55,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 3,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 3,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 3,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 3,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 42,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 42,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 276,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 279,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 147,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 148,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 208,
+          "limited_by": null,
+          "order": "O0007",
+          "requested": 210,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 54,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 55,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 6,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 6,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 4,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 4,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 42,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 42,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 87,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 87,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 146,
+          "limited_by": null,
+          "order": "O0004",
+          "requested": 147,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 207,
+          "limited_by": null,
+          "order": "O0007",
+          "requested": 208,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 54,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 54,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "DISPLAY",
+          "po": "PO0014",
+          "qty": 1500
+        },
+        {
+          "material": "IC-WIFI",
+          "po": "PO0024",
+          "qty": 1500
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 15.6
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 25.4
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 153.2
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 67.1
+        }
+      },
+      "cost_so_far": 16773.97,
+      "day": 3,
+      "purchases": [],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 3,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 3,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 113,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 114,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 25,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 25,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 112,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 113,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CABLE-A",
+          "po": "PO0008",
+          "qty": 2700
+        },
+        {
+          "material": "CAP-KIT",
+          "po": "PO0009",
+          "qty": 10500
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0010",
+          "qty": 1500
+        },
+        {
+          "material": "CARTON-S",
+          "po": "PO0011",
+          "qty": 10600
+        },
+        {
+          "material": "CONN-A",
+          "po": "PO0012",
+          "qty": 5400
+        },
+        {
+          "material": "CONN-B",
+          "po": "PO0013",
+          "qty": 4600
+        },
+        {
+          "material": "ENCL-L",
+          "po": "PO0016",
+          "qty": 2500
+        },
+        {
+          "material": "ENCL-M",
+          "po": "PO0017",
+          "qty": 4000
+        },
+        {
+          "material": "ENCL-S",
+          "po": "PO0018",
+          "qty": 5300
+        },
+        {
+          "material": "HEATSINK",
+          "po": "PO0019",
+          "qty": 3500
+        },
+        {
+          "material": "IC-MCU1",
+          "po": "PO0020",
+          "qty": 4800
+        },
+        {
+          "material": "IC-MCU2",
+          "po": "PO0021",
+          "qty": 4500
+        },
+        {
+          "material": "IC-PWR",
+          "po": "PO0022",
+          "qty": 5200
+        },
+        {
+          "material": "IC-SENS",
+          "po": "PO0023",
+          "qty": 1400
+        },
+        {
+          "material": "LABEL",
+          "po": "PO0026",
+          "qty": 11700
+        },
+        {
+          "material": "LED-STR",
+          "po": "PO0027",
+          "qty": 5300
+        },
+        {
+          "material": "PCB-A",
+          "po": "PO0028",
+          "qty": 600
+        },
+        {
+          "material": "PCB-B",
+          "po": "PO0029",
+          "qty": 1600
+        },
+        {
+          "material": "PCB-C",
+          "po": "PO0030",
+          "qty": 3300
+        },
+        {
+          "material": "PCB-D",
+          "po": "PO0031",
+          "qty": 2400
+        },
+        {
+          "material": "PCB-E",
+          "po": "PO0032",
+          "qty": 1900
+        },
+        {
+          "material": "PCB-F",
+          "po": "PO0033",
+          "qty": 1200
+        },
+        {
+          "material": "PCB-G",
+          "po": "PO0034",
+          "qty": 500
+        },
+        {
+          "material": "PCB-H",
+          "po": "PO0035",
+          "qty": 1100
+        },
+        {
+          "material": "PCB-I",
+          "po": "PO0036",
+          "qty": 700
+        },
+        {
+          "material": "PCB-J",
+          "po": "PO0037",
+          "qty": 2800
+        },
+        {
+          "material": "RELAY-12V",
+          "po": "PO0038",
+          "qty": 900
+        },
+        {
+          "material": "RES-KIT",
+          "po": "PO0039",
+          "qty": 12000
+        },
+        {
+          "material": "SOLDER-BAR",
+          "po": "PO0040",
+          "qty": 200
+        },
+        {
+          "material": "XFMR-L",
+          "po": "PO0041",
+          "qty": 2100
+        },
+        {
+          "material": "XFMR-S",
+          "po": "PO0042",
+          "qty": 1400
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.8
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.6
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 719.9
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 479.5
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.9
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 654.2
+        }
+      },
+      "cost_so_far": 16964.76,
+      "day": 4,
+      "purchases": [],
+      "runs": [
+        {
+          "done": 51,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 51,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 158,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 159,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 379,
+          "limited_by": null,
+          "order": "O0003",
+          "requested": 381,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 214,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 215,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 52,
+          "limited_by": null,
+          "order": "O0023",
+          "requested": 52,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 51,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 51,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 157,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 158,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 377,
+          "limited_by": null,
+          "order": "O0003",
+          "requested": 379,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 110,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 111,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 108,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 109,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 25,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 25,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 279,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 280,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 371,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 373,
+          "scrapped": 2,
+          "station": "S3"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 107,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 108,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 205,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 206,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 25,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 25,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 278,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 279,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 146,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 147,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 50,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 51,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 106,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 107,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 148,
+          "limited_by": null,
+          "order": "O0012",
+          "requested": 149,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 155,
+          "limited_by": null,
+          "order": "O0001",
+          "requested": 157,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 373,
+          "limited_by": null,
+          "order": "O0003",
+          "requested": 377,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 58,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 59,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 192,
+          "limited_by": null,
+          "order": "O0006",
+          "requested": 193,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 50,
+          "limited_by": null,
+          "order": "O0014",
+          "requested": 50,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 105,
+          "limited_by": null,
+          "order": "O0019",
+          "requested": 106,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 289,
+          "limited_by": null,
+          "order": "O0012",
+          "requested": 290,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 371,
+          "limited_by": null,
+          "order": "O0003",
+          "requested": 373,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 58,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 58,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 31,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 31,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CAP-KIT",
+          "po": "PO9002",
+          "qty": 1600
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO9006",
+          "qty": 400
+        },
+        {
+          "material": "RELAY-12V",
+          "po": "PO9007",
+          "qty": 700
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.9
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.9
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 430.2
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 435.4
+        },
+        "S5": {
+          "capacity": 750,
+          "used": 749.5
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 317.0
+        }
+      },
+      "cost_so_far": 20855.73,
+      "day": 5,
+      "purchases": [
+        {
+          "arrival_day": 7,
+          "expedite": true,
+          "material": "IC-WIFI",
+          "po": "PO0043",
+          "qty": 500,
+          "supplier": "PACIFIC-ASIA"
+        }
+      ],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 188,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 189,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 164,
+          "limited_by": null,
+          "order": "O0022",
+          "requested": 165,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 377,
+          "limited_by": null,
+          "order": "O0010",
+          "requested": 379,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 176,
+          "limited_by": null,
+          "order": "O0025",
+          "requested": 177,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 104,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 105,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 187,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 188,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 163,
+          "limited_by": null,
+          "order": "O0022",
+          "requested": 164,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 355,
+          "limited_by": null,
+          "order": "O0010",
+          "requested": 357,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 186,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 187,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 83,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 83,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 249,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 250,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 306,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 308,
+          "scrapped": 2,
+          "station": "S4"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 185,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 186,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 248,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 249,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 154,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 156,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 204,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 206,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 183,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 185,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 161,
+          "limited_by": null,
+          "order": "O0022",
+          "requested": 163,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 351,
+          "limited_by": null,
+          "order": "O0010",
+          "requested": 355,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 68,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 69,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 68,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 68,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 153,
+          "limited_by": null,
+          "order": "O0011",
+          "requested": 154,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 203,
+          "limited_by": null,
+          "order": "O0018",
+          "requested": 204,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 182,
+          "limited_by": null,
+          "order": "O0021",
+          "requested": 183,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.7
+        },
+        "S2": {
+          "capacity": 0,
+          "used": 0
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 0.7
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 165.5
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.3
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 557.8
+        }
+      },
+      "cost_so_far": 21166.58,
+      "day": 6,
+      "purchases": [
+        {
+          "arrival_day": 9,
+          "expedite": false,
+          "material": "PCB-G",
+          "po": "PO0044",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 9,
+          "expedite": false,
+          "material": "RELAY-12V",
+          "po": "PO0045",
+          "qty": 800,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 20,
+          "limited_by": null,
+          "order": "O0025",
+          "requested": 20,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0010",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 259,
+          "limited_by": null,
+          "order": "O0002",
+          "requested": 260,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 225,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 226,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 177,
+          "limited_by": null,
+          "order": "O0023",
+          "requested": 178,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 174,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 175,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 283,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 284,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 449,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 454,
+          "scrapped": 5,
+          "station": "S5"
+        },
+        {
+          "done": 210,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 212,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 4,
+          "limited_by": null,
+          "order": "O0010",
+          "requested": 4,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 213,
+          "limited_by": null,
+          "order": "O0027",
+          "requested": 215,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 141,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 142,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 212,
+          "limited_by": null,
+          "order": "O0027",
+          "requested": 213,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 447,
+          "limited_by": null,
+          "order": "O0013",
+          "requested": 449,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 209,
+          "limited_by": null,
+          "order": "O0024",
+          "requested": 210,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 140,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 141,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "IC-PWR",
+          "po": "PO9004",
+          "qty": 700
+        },
+        {
+          "material": "IC-WIFI",
+          "po": "PO0043",
+          "qty": 500
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 477.9
+        },
+        "S2": {
+          "capacity": 0,
+          "used": 0
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 300.4
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 199.5
+        }
+      },
+      "cost_so_far": 21620.78,
+      "day": 7,
+      "purchases": [
+        {
+          "arrival_day": 10,
+          "expedite": false,
+          "material": "PCB-G",
+          "po": "PO0046",
+          "qty": 700,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 10,
+          "expedite": false,
+          "material": "RELAY-12V",
+          "po": "PO0047",
+          "qty": 2600,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0002",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0023",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 240,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 241,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 337,
+          "limited_by": null,
+          "order": "O0030",
+          "requested": 339,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 383,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 385,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 108,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 109,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 280,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 283,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 26,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 26,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 108,
+          "limited_by": null,
+          "order": "O0017",
+          "requested": 109,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 279,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 280,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 26,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 26,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "PCB-A",
+          "po": "PO9001",
+          "qty": 200
+        },
+        {
+          "material": "XFMR-S",
+          "po": "PO9005",
+          "qty": 200
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.6
+        },
+        "S2": {
+          "capacity": 300,
+          "used": 299.8
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 128.4
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 98.5
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 357.3
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 102.0
+        }
+      },
+      "cost_so_far": 25865.72,
+      "day": 8,
+      "purchases": [
+        {
+          "arrival_day": 10,
+          "expedite": true,
+          "material": "IC-WIFI",
+          "po": "PO0048",
+          "qty": 500,
+          "supplier": "PACIFIC-ASIA"
+        },
+        {
+          "arrival_day": 11,
+          "expedite": false,
+          "material": "PCB-A",
+          "po": "PO0049",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 493,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 495,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 270,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 271,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 24,
+          "limited_by": null,
+          "order": "O0010",
+          "requested": 24,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 335,
+          "limited_by": null,
+          "order": "O0030",
+          "requested": 337,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 148,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 149,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 147,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 148,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 146,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 147,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 134,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 146,
+          "scrapped": 12,
+          "station": "S5"
+        },
+        {
+          "done": 24,
+          "limited_by": null,
+          "order": "O0010",
+          "requested": 24,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 332,
+          "limited_by": null,
+          "order": "O0030",
+          "requested": 335,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 3,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 3,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 133,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 134,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 4,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 4,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.9
+        },
+        "S2": {
+          "capacity": 570,
+          "used": 569.8
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 648.8
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 404.0
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.0
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 402.4
+        }
+      },
+      "cost_so_far": 26561.77,
+      "day": 9,
+      "purchases": [
+        {
+          "arrival_day": 12,
+          "expedite": false,
+          "material": "PCB-A",
+          "po": "PO0050",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 12,
+          "expedite": false,
+          "material": "SOLDER-PASTE",
+          "po": "PO0051",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 257,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 258,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 171,
+          "limited_by": null,
+          "order": "O0034",
+          "requested": 172,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 223,
+          "limited_by": null,
+          "order": "O0032",
+          "requested": 224,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 320,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 322,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 345,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 347,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 465,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 467,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 344,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 346,
+          "scrapped": 2,
+          "station": "S3"
+        },
+        {
+          "done": 463,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 465,
+          "scrapped": 2,
+          "station": "S3"
+        },
+        {
+          "done": 343,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 345,
+          "scrapped": 2,
+          "station": "S4"
+        },
+        {
+          "done": 461,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 463,
+          "scrapped": 2,
+          "station": "S4"
+        },
+        {
+          "done": 327,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 355,
+          "scrapped": 28,
+          "station": "S5"
+        },
+        {
+          "done": 326,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 354,
+          "scrapped": 28,
+          "station": "S5"
+        },
+        {
+          "done": 326,
+          "limited_by": null,
+          "order": "O0015",
+          "requested": 328,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 324,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 326,
+          "scrapped": 2,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "IC-WIFI",
+          "po": "PO0048",
+          "qty": 500
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.7
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.5
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 256.0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 224.1
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.9
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 415.8
+        }
+      },
+      "cost_so_far": 27125.24,
+      "day": 10,
+      "holds": [
+        {
+          "material": "IC-MCU2",
+          "qty": 400
+        }
+      ],
+      "purchases": [
+        {
+          "arrival_day": 13,
+          "expedite": false,
+          "material": "CAP-KIT",
+          "po": "PO0052",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 13,
+          "expedite": false,
+          "material": "ENCL-S",
+          "po": "PO0053",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 13,
+          "expedite": false,
+          "material": "IC-MCU1",
+          "po": "PO0054",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 13,
+          "expedite": false,
+          "material": "IC-PWR",
+          "po": "PO0055",
+          "qty": 1200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 13,
+          "expedite": false,
+          "material": "PCB-A",
+          "po": "PO0056",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 309,
+          "limited_by": null,
+          "order": "O0059",
+          "requested": 311,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 147,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 148,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0034",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0032",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 382,
+          "limited_by": null,
+          "order": "O0036",
+          "requested": 384,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 27,
+          "limited_by": null,
+          "order": "O0005",
+          "requested": 27,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 307,
+          "limited_by": null,
+          "order": "O0059",
+          "requested": 309,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 225,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 226,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 63,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 63,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 65,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 65,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 224,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 225,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 65,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 65,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 65,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 65,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 223,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 224,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 67,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 67,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 65,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 65,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 304,
+          "limited_by": null,
+          "order": "O0059",
+          "requested": 307,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 221,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 223,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 186,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 202,
+          "scrapped": 16,
+          "station": "S5"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 302,
+          "limited_by": null,
+          "order": "O0059",
+          "requested": 304,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 220,
+          "limited_by": null,
+          "order": "O0016",
+          "requested": 221,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 187,
+          "limited_by": null,
+          "order": "O0026",
+          "requested": 188,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "PCB-G",
+          "po": "PO0044",
+          "qty": 200
+        },
+        {
+          "material": "RELAY-12V",
+          "po": "PO0045",
+          "qty": 800
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.7
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.9
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 604.1
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 479.9
+        },
+        "S5": {
+          "capacity": 360,
+          "used": 354.8
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 223.5
+        }
+      },
+      "cost_so_far": 28220.51,
+      "day": 11,
+      "purchases": [
+        {
+          "arrival_day": 14,
+          "expedite": false,
+          "material": "CAP-KIT",
+          "po": "PO0057",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 14,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0058",
+          "qty": 300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 14,
+          "expedite": false,
+          "material": "IC-MCU1",
+          "po": "PO0059",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 14,
+          "expedite": false,
+          "material": "IC-SENS",
+          "po": "PO0060",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 14,
+          "expedite": false,
+          "material": "LABEL",
+          "po": "PO0061",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 14,
+          "expedite": false,
+          "material": "PCB-B",
+          "po": "PO0062",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 14,
+          "expedite": false,
+          "material": "PCB-H",
+          "po": "PO0063",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0036",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 134,
+          "limited_by": null,
+          "order": "O0037",
+          "requested": 135,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 342,
+          "limited_by": null,
+          "order": "O0005",
+          "requested": 344,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 343,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 345,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 83,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 83,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 383,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 385,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 171,
+          "limited_by": null,
+          "order": "O0034",
+          "requested": 172,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 223,
+          "limited_by": null,
+          "order": "O0032",
+          "requested": 224,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 13,
+          "limited_by": null,
+          "order": "O0036",
+          "requested": 13,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 433,
+          "limited_by": null,
+          "order": "O0060",
+          "requested": 435,
+          "scrapped": 2,
+          "station": "S3"
+        },
+        {
+          "done": 83,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 83,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 381,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 383,
+          "scrapped": 2,
+          "station": "S3"
+        },
+        {
+          "done": 431,
+          "limited_by": null,
+          "order": "O0060",
+          "requested": 433,
+          "scrapped": 2,
+          "station": "S4"
+        },
+        {
+          "done": 83,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 83,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 379,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 381,
+          "scrapped": 2,
+          "station": "S4"
+        },
+        {
+          "done": 46,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 46,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 15,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 15,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 427,
+          "limited_by": null,
+          "order": "O0060",
+          "requested": 431,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 425,
+          "limited_by": null,
+          "order": "O0060",
+          "requested": 427,
+          "scrapped": 2,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "PCB-G",
+          "po": "PO0046",
+          "qty": 700
+        },
+        {
+          "material": "RELAY-12V",
+          "po": "PO0047",
+          "qty": 2600
+        },
+        {
+          "material": "PCB-A",
+          "po": "PO0050",
+          "qty": 200
+        },
+        {
+          "material": "SOLDER-PASTE",
+          "po": "PO0051",
+          "qty": 100
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 479.6
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.6
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 1.2
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 213.4
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.9
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 402.6
+        }
+      },
+      "cost_so_far": 29161.27,
+      "day": 12,
+      "purchases": [
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "CAP-KIT",
+          "po": "PO0064",
+          "qty": 1200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "CARTON-S",
+          "po": "PO0065",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "CONN-B",
+          "po": "PO0066",
+          "qty": 800,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "ENCL-M",
+          "po": "PO0067",
+          "qty": 300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "ENCL-S",
+          "po": "PO0068",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "IC-MCU2",
+          "po": "PO0069",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "IC-PWR",
+          "po": "PO0070",
+          "qty": 1900,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "LABEL",
+          "po": "PO0071",
+          "qty": 1000,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "LED-STR",
+          "po": "PO0072",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "PCB-E",
+          "po": "PO0073",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "RES-KIT",
+          "po": "PO0074",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 15,
+          "expedite": false,
+          "material": "XFMR-S",
+          "po": "PO0075",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0037",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 18,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 18,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0005",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 82,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 82,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 463,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 465,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 285,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 286,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 259,
+          "limited_by": null,
+          "order": "O0002",
+          "requested": 260,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 229,
+          "limited_by": null,
+          "order": "O0023",
+          "requested": 230,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 134,
+          "limited_by": null,
+          "order": "O0037",
+          "requested": 135,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 216,
+          "limited_by": null,
+          "order": "O0036",
+          "requested": 217,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 465,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 467,
+          "scrapped": 2,
+          "station": "S4"
+        },
+        {
+          "done": 4,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 4,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 46,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 46,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 256,
+          "limited_by": null,
+          "order": "O0002",
+          "requested": 259,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 227,
+          "limited_by": null,
+          "order": "O0023",
+          "requested": 229,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 133,
+          "limited_by": null,
+          "order": "O0037",
+          "requested": 134,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 322,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 325,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 46,
+          "limited_by": null,
+          "order": "O0028",
+          "requested": 46,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 255,
+          "limited_by": null,
+          "order": "O0002",
+          "requested": 256,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 226,
+          "limited_by": null,
+          "order": "O0023",
+          "requested": 227,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 320,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 322,
+          "scrapped": 2,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "PCB-A",
+          "po": "PO0049",
+          "qty": 100
+        },
+        {
+          "material": "CAP-KIT",
+          "po": "PO0052",
+          "qty": 100
+        },
+        {
+          "material": "ENCL-S",
+          "po": "PO0053",
+          "qty": 100
+        },
+        {
+          "material": "IC-MCU1",
+          "po": "PO0054",
+          "qty": 200
+        },
+        {
+          "material": "IC-PWR",
+          "po": "PO0055",
+          "qty": 1200
+        },
+        {
+          "material": "PCB-A",
+          "po": "PO0056",
+          "qty": 500
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 140.1
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.6
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 290.3
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 266.4
+        },
+        "S5": {
+          "capacity": 750,
+          "used": 749.8
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 455.9
+        }
+      },
+      "cost_so_far": 29886.83,
+      "day": 13,
+      "purchases": [
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "CABLE-A",
+          "po": "PO0076",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "CAP-KIT",
+          "po": "PO0077",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0078",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "CARTON-S",
+          "po": "PO0079",
+          "qty": 700,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "CONN-A",
+          "po": "PO0080",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "ENCL-L",
+          "po": "PO0081",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "ENCL-M",
+          "po": "PO0082",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "ENCL-S",
+          "po": "PO0083",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "IC-MCU1",
+          "po": "PO0084",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "LABEL",
+          "po": "PO0085",
+          "qty": 1000,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "PCB-H",
+          "po": "PO0086",
+          "qty": 700,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "RES-KIT",
+          "po": "PO0087",
+          "qty": 700,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 16,
+          "expedite": false,
+          "material": "XFMR-L",
+          "po": "PO0088",
+          "qty": 800,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 57,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 57,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 90,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 90,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 154,
+          "limited_by": null,
+          "order": "O0036",
+          "requested": 155,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 57,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 57,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 369,
+          "limited_by": null,
+          "order": "O0005",
+          "requested": 371,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 122,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 123,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 303,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 305,
+          "scrapped": 2,
+          "station": "S3"
+        },
+        {
+          "done": 57,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 57,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 301,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 303,
+          "scrapped": 2,
+          "station": "S4"
+        },
+        {
+          "done": 57,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 57,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 298,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 301,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 56,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 57,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 62,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 63,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 365,
+          "limited_by": null,
+          "order": "O0005",
+          "requested": 369,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 22,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 22,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 297,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 298,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 56,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 56,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 64,
+          "limited_by": null,
+          "order": "O0029",
+          "requested": 64,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 363,
+          "limited_by": null,
+          "order": "O0005",
+          "requested": 365,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 22,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 22,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CAP-KIT",
+          "po": "PO0057",
+          "qty": 200
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0058",
+          "qty": 300
+        },
+        {
+          "material": "IC-MCU1",
+          "po": "PO0059",
+          "qty": 100
+        },
+        {
+          "material": "IC-SENS",
+          "po": "PO0060",
+          "qty": 200
+        },
+        {
+          "material": "LABEL",
+          "po": "PO0061",
+          "qty": 600
+        },
+        {
+          "material": "PCB-B",
+          "po": "PO0062",
+          "qty": 100
+        },
+        {
+          "material": "PCB-H",
+          "po": "PO0063",
+          "qty": 100
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 386.6
+        },
+        "S2": {
+          "capacity": 570,
+          "used": 569.4
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 80.0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 70.9
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.6
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 458.5
+        }
+      },
+      "cost_so_far": 30483.99,
+      "day": 14,
+      "purchases": [
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "CAP-KIT",
+          "po": "PO0089",
+          "qty": 1300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "CARTON-S",
+          "po": "PO0090",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "ENCL-S",
+          "po": "PO0091",
+          "qty": 300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "IC-MCU1",
+          "po": "PO0092",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "LED-STR",
+          "po": "PO0093",
+          "qty": 900,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "PCB-A",
+          "po": "PO0094",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "PCB-C",
+          "po": "PO0095",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 17,
+          "expedite": false,
+          "material": "RES-KIT",
+          "po": "PO0096",
+          "qty": 1000,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 523,
+          "limited_by": null,
+          "order": "O0062",
+          "requested": 526,
+          "scrapped": 3,
+          "station": "S1"
+        },
+        {
+          "done": 359,
+          "limited_by": null,
+          "order": "O0042",
+          "requested": 361,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 520,
+          "limited_by": null,
+          "order": "O0062",
+          "requested": 523,
+          "scrapped": 3,
+          "station": "S2"
+        },
+        {
+          "done": 195,
+          "limited_by": null,
+          "order": "O0025",
+          "requested": 196,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 292,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 293,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 100,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 100,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 101,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 102,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 103,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 104,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 193,
+          "limited_by": null,
+          "order": "O0025",
+          "requested": 195,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 388,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 392,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 146,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 147,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 52,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 53,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 103,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 104,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 192,
+          "limited_by": null,
+          "order": "O0025",
+          "requested": 193,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 386,
+          "limited_by": null,
+          "order": "O0008",
+          "requested": 388,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 145,
+          "limited_by": null,
+          "order": "O0033",
+          "requested": 146,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0040",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 52,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 52,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CAP-KIT",
+          "po": "PO0064",
+          "qty": 1200
+        },
+        {
+          "material": "CARTON-S",
+          "po": "PO0065",
+          "qty": 400
+        },
+        {
+          "material": "CONN-B",
+          "po": "PO0066",
+          "qty": 800
+        },
+        {
+          "material": "ENCL-M",
+          "po": "PO0067",
+          "qty": 300
+        },
+        {
+          "material": "ENCL-S",
+          "po": "PO0068",
+          "qty": 600
+        },
+        {
+          "material": "IC-MCU2",
+          "po": "PO0069",
+          "qty": 500
+        },
+        {
+          "material": "IC-PWR",
+          "po": "PO0070",
+          "qty": 1900
+        },
+        {
+          "material": "LABEL",
+          "po": "PO0071",
+          "qty": 1000
+        },
+        {
+          "material": "LED-STR",
+          "po": "PO0072",
+          "qty": 500
+        },
+        {
+          "material": "PCB-E",
+          "po": "PO0073",
+          "qty": 400
+        },
+        {
+          "material": "RES-KIT",
+          "po": "PO0074",
+          "qty": 400
+        },
+        {
+          "material": "XFMR-S",
+          "po": "PO0075",
+          "qty": 600
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 346.3
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.6
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 0
+        },
+        "S4": {
+          "capacity": 240,
+          "used": 0.5
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.8
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 485.5
+        }
+      },
+      "cost_so_far": 30815.78,
+      "day": 15,
+      "purchases": [
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "CAP-KIT",
+          "po": "PO0097",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "ENCL-M",
+          "po": "PO0098",
+          "qty": 2300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "IC-MCU1",
+          "po": "PO0099",
+          "qty": 1000,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "IC-SENS",
+          "po": "PO0100",
+          "qty": 300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "LABEL",
+          "po": "PO0101",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "PCB-A",
+          "po": "PO0102",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "PCB-B",
+          "po": "PO0103",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 18,
+          "expedite": false,
+          "material": "RES-KIT",
+          "po": "PO0104",
+          "qty": 700,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0042",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 131,
+          "limited_by": null,
+          "order": "O0045",
+          "requested": 132,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 247,
+          "limited_by": null,
+          "order": "O0043",
+          "requested": 248,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 398,
+          "limited_by": null,
+          "order": "O0044",
+          "requested": 400,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 359,
+          "limited_by": null,
+          "order": "O0042",
+          "requested": 361,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 462,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 464,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 47,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 47,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 355,
+          "limited_by": null,
+          "order": "O0042",
+          "requested": 359,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 457,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 462,
+          "scrapped": 5,
+          "station": "S5"
+        },
+        {
+          "done": 47,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 47,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 276,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 279,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 3,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 3,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 353,
+          "limited_by": null,
+          "order": "O0042",
+          "requested": 355,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 455,
+          "limited_by": null,
+          "order": "O0038",
+          "requested": 457,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 47,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 47,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 275,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 276,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CABLE-A",
+          "po": "PO0076",
+          "qty": 600
+        },
+        {
+          "material": "CAP-KIT",
+          "po": "PO0077",
+          "qty": 200
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0078",
+          "qty": 600
+        },
+        {
+          "material": "CARTON-S",
+          "po": "PO0079",
+          "qty": 700
+        },
+        {
+          "material": "CONN-A",
+          "po": "PO0080",
+          "qty": 600
+        },
+        {
+          "material": "ENCL-L",
+          "po": "PO0081",
+          "qty": 500
+        },
+        {
+          "material": "ENCL-M",
+          "po": "PO0082",
+          "qty": 100
+        },
+        {
+          "material": "ENCL-S",
+          "po": "PO0083",
+          "qty": 400
+        },
+        {
+          "material": "IC-MCU1",
+          "po": "PO0084",
+          "qty": 600
+        },
+        {
+          "material": "LABEL",
+          "po": "PO0085",
+          "qty": 1000
+        },
+        {
+          "material": "PCB-H",
+          "po": "PO0086",
+          "qty": 700
+        },
+        {
+          "material": "RES-KIT",
+          "po": "PO0087",
+          "qty": 700
+        },
+        {
+          "material": "XFMR-L",
+          "po": "PO0088",
+          "qty": 800
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 87.8
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.4
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 239.4
+        },
+        "S4": {
+          "capacity": 240,
+          "used": 153.4
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.9
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 460.5
+        }
+      },
+      "cost_so_far": 31152.87,
+      "day": 16,
+      "purchases": [
+        {
+          "arrival_day": 19,
+          "expedite": false,
+          "material": "CABLE-A",
+          "po": "PO0105",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 19,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0106",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 19,
+          "expedite": false,
+          "material": "CONN-A",
+          "po": "PO0107",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 19,
+          "expedite": false,
+          "material": "ENCL-L",
+          "po": "PO0108",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 19,
+          "expedite": false,
+          "material": "LABEL",
+          "po": "PO0109",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 24,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 24,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 15,
+          "limited_by": null,
+          "order": "O0043",
+          "requested": 15,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 22,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 22,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 356,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 379,
+          "scrapped": 23,
+          "station": "S2"
+        },
+        {
+          "done": 123,
+          "limited_by": null,
+          "order": "O0045",
+          "requested": 131,
+          "scrapped": 8,
+          "station": "S2"
+        },
+        {
+          "done": 263,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 280,
+          "scrapped": 17,
+          "station": "S2"
+        },
+        {
+          "done": 92,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 92,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 249,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 250,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 92,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 92,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 248,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 249,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 91,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 92,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 352,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 356,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 152,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 154,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 260,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 263,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 66,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 67,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 91,
+          "limited_by": null,
+          "order": "O0061",
+          "requested": 91,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 350,
+          "limited_by": null,
+          "order": "O0035",
+          "requested": 352,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 152,
+          "limited_by": null,
+          "order": "O0031",
+          "requested": 153,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 259,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 260,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 66,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 66,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CAP-KIT",
+          "po": "PO0089",
+          "qty": 1300
+        },
+        {
+          "material": "CARTON-S",
+          "po": "PO0090",
+          "qty": 100
+        },
+        {
+          "material": "ENCL-S",
+          "po": "PO0091",
+          "qty": 300
+        },
+        {
+          "material": "IC-MCU1",
+          "po": "PO0092",
+          "qty": 500
+        },
+        {
+          "material": "LED-STR",
+          "po": "PO0093",
+          "qty": 900
+        },
+        {
+          "material": "PCB-A",
+          "po": "PO0094",
+          "qty": 500
+        },
+        {
+          "material": "PCB-C",
+          "po": "PO0095",
+          "qty": 400
+        },
+        {
+          "material": "RES-KIT",
+          "po": "PO0096",
+          "qty": 1000
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 179.2
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 479.9
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 264.9
+        },
+        "S4": {
+          "capacity": 240,
+          "used": 209.4
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.7
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 325.6
+        }
+      },
+      "cost_so_far": 31489.37,
+      "day": 17,
+      "purchases": [
+        {
+          "arrival_day": 20,
+          "expedite": false,
+          "material": "CABLE-A",
+          "po": "PO0110",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 20,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0111",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 20,
+          "expedite": false,
+          "material": "ENCL-L",
+          "po": "PO0112",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 20,
+          "expedite": false,
+          "material": "PCB-H",
+          "po": "PO0113",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 20,
+          "expedite": false,
+          "material": "XFMR-L",
+          "po": "PO0114",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 9,
+          "limited_by": null,
+          "order": "O0045",
+          "requested": 9,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 208,
+          "limited_by": null,
+          "order": "O0048",
+          "requested": 209,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 63,
+          "limited_by": null,
+          "order": "O0044",
+          "requested": 63,
+          "scrapped": 0,
+          "station": "S1"
+        },
+        {
+          "done": 92,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 98,
+          "scrapped": 6,
+          "station": "S2"
+        },
+        {
+          "done": 16,
+          "limited_by": null,
+          "order": "O0045",
+          "requested": 17,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 246,
+          "limited_by": null,
+          "order": "O0043",
+          "requested": 262,
+          "scrapped": 16,
+          "station": "S2"
+        },
+        {
+          "done": 196,
+          "limited_by": null,
+          "order": "O0048",
+          "requested": 208,
+          "scrapped": 12,
+          "station": "S2"
+        },
+        {
+          "done": 162,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 172,
+          "scrapped": 10,
+          "station": "S2"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 161,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 162,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 209,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 210,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 160,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 161,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 208,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 209,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 94,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 95,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 182,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 184,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 244,
+          "limited_by": null,
+          "order": "O0043",
+          "requested": 246,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 194,
+          "limited_by": null,
+          "order": "O0048",
+          "requested": 196,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 158,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 160,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 52,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 53,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 4,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 4,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 181,
+          "limited_by": null,
+          "order": "O0046",
+          "requested": 182,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 193,
+          "limited_by": null,
+          "order": "O0048",
+          "requested": 194,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 157,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 158,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 52,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 52,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CAP-KIT",
+          "po": "PO0097",
+          "qty": 500
+        },
+        {
+          "material": "ENCL-M",
+          "po": "PO0098",
+          "qty": 2300
+        },
+        {
+          "material": "IC-MCU1",
+          "po": "PO0099",
+          "qty": 1000
+        },
+        {
+          "material": "IC-SENS",
+          "po": "PO0100",
+          "qty": 300
+        },
+        {
+          "material": "LABEL",
+          "po": "PO0101",
+          "qty": 400
+        },
+        {
+          "material": "PCB-A",
+          "po": "PO0102",
+          "qty": 600
+        },
+        {
+          "material": "PCB-B",
+          "po": "PO0103",
+          "qty": 400
+        },
+        {
+          "material": "RES-KIT",
+          "po": "PO0104",
+          "qty": 700
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 397.4
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 256.1
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 205.0
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 478.6
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 280.5
+        }
+      },
+      "cost_so_far": 31833.45,
+      "day": 18,
+      "purchases": [
+        {
+          "arrival_day": 21,
+          "expedite": false,
+          "material": "CABLE-A",
+          "po": "PO0115",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 21,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0116",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 21,
+          "expedite": false,
+          "material": "ENCL-L",
+          "po": "PO0117",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 21,
+          "expedite": false,
+          "material": "PCB-H",
+          "po": "PO0118",
+          "qty": 600,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 21,
+          "expedite": false,
+          "material": "XFMR-L",
+          "po": "PO0119",
+          "qty": 500,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 6,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 6,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 221,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 235,
+          "scrapped": 14,
+          "station": "S2"
+        },
+        {
+          "done": 433,
+          "limited_by": null,
+          "order": "O0044",
+          "requested": 461,
+          "scrapped": 28,
+          "station": "S2"
+        },
+        {
+          "done": 221,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 222,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 145,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 146,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 221,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 222,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 144,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 145,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 7,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 7,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 221,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 223,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 156,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 158,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 143,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 144,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 221,
+          "limited_by": null,
+          "order": "O0039",
+          "requested": 222,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 155,
+          "limited_by": null,
+          "order": "O0047",
+          "requested": 156,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 142,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 143,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CABLE-A",
+          "po": "PO0105",
+          "qty": 100
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0106",
+          "qty": 100
+        },
+        {
+          "material": "CONN-A",
+          "po": "PO0107",
+          "qty": 100
+        },
+        {
+          "material": "ENCL-L",
+          "po": "PO0108",
+          "qty": 100
+        },
+        {
+          "material": "LABEL",
+          "po": "PO0109",
+          "qty": 200
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 0,
+          "used": 0
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 0.5
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 1.6
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 1.5
+        }
+      },
+      "cost_so_far": 32178.05,
+      "day": 19,
+      "purchases": [
+        {
+          "arrival_day": 22,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0120",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 22,
+          "expedite": false,
+          "material": "ENCL-L",
+          "po": "PO0121",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 22,
+          "expedite": false,
+          "material": "PCB-H",
+          "po": "PO0122",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 22,
+          "expedite": false,
+          "material": "XFMR-L",
+          "po": "PO0123",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 3,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 3,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CABLE-A",
+          "po": "PO0110",
+          "qty": 100
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0111",
+          "qty": 100
+        },
+        {
+          "material": "ENCL-L",
+          "po": "PO0112",
+          "qty": 100
+        },
+        {
+          "material": "PCB-H",
+          "po": "PO0113",
+          "qty": 200
+        },
+        {
+          "material": "XFMR-L",
+          "po": "PO0114",
+          "qty": 100
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 208.8
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 250.0
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 140.0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 209.6
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 526.8
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 186.8
+        }
+      },
+      "cost_so_far": 32765.21,
+      "day": 20,
+      "purchases": [
+        {
+          "arrival_day": 23,
+          "expedite": false,
+          "material": "CABLE-A",
+          "po": "PO0124",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 23,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0125",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 470,
+          "limited_by": null,
+          "order": "O0055",
+          "requested": 472,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 468,
+          "limited_by": null,
+          "order": "O0055",
+          "requested": 470,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 199,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 200,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 174,
+          "limited_by": null,
+          "order": "O0054",
+          "requested": 175,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 198,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 199,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 172,
+          "limited_by": null,
+          "order": "O0054",
+          "requested": 174,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 196,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 198,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 463,
+          "limited_by": null,
+          "order": "O0055",
+          "requested": 468,
+          "scrapped": 5,
+          "station": "S5"
+        },
+        {
+          "done": 171,
+          "limited_by": null,
+          "order": "O0054",
+          "requested": 172,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 195,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 196,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CABLE-A",
+          "po": "PO0115",
+          "qty": 400
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0116",
+          "qty": 500
+        },
+        {
+          "material": "ENCL-L",
+          "po": "PO0117",
+          "qty": 500
+        },
+        {
+          "material": "PCB-H",
+          "po": "PO0118",
+          "qty": 600
+        },
+        {
+          "material": "XFMR-L",
+          "po": "PO0119",
+          "qty": 500
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 223.9
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 264.0
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 420.0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 268.7
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 719.4
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 411.1
+        }
+      },
+      "cost_so_far": 33346.38,
+      "day": 21,
+      "purchases": [
+        {
+          "arrival_day": 24,
+          "expedite": false,
+          "material": "CABLE-A",
+          "po": "PO0126",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 24,
+          "expedite": false,
+          "material": "CARTON-L",
+          "po": "PO0127",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 24,
+          "expedite": false,
+          "material": "ENCL-L",
+          "po": "PO0128",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 24,
+          "expedite": false,
+          "material": "IC-SENS",
+          "po": "PO0129",
+          "qty": 400,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 24,
+          "expedite": false,
+          "material": "PCB-B",
+          "po": "PO0130",
+          "qty": 300,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 24,
+          "expedite": false,
+          "material": "PCB-H",
+          "po": "PO0131",
+          "qty": 200,
+          "supplier": "KLTRADE"
+        },
+        {
+          "arrival_day": 24,
+          "expedite": false,
+          "material": "XFMR-L",
+          "po": "PO0132",
+          "qty": 100,
+          "supplier": "KLTRADE"
+        }
+      ],
+      "runs": [
+        {
+          "done": 125,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 126,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 339,
+          "limited_by": null,
+          "order": "O0057",
+          "requested": 341,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 124,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 125,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 337,
+          "limited_by": null,
+          "order": "O0057",
+          "requested": 339,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 100,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 101,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 145,
+          "limited_by": null,
+          "order": "O0056",
+          "requested": 146,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 298,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 300,
+          "scrapped": 2,
+          "station": "S3"
+        },
+        {
+          "done": 53,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 53,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 100,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 101,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 144,
+          "limited_by": null,
+          "order": "O0056",
+          "requested": 145,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 297,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 298,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 53,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 53,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 101,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 102,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 143,
+          "limited_by": null,
+          "order": "O0056",
+          "requested": 144,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 123,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 124,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 334,
+          "limited_by": null,
+          "order": "O0057",
+          "requested": 337,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 270,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 273,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 101,
+          "limited_by": null,
+          "order": "O0051",
+          "requested": 102,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 142,
+          "limited_by": null,
+          "order": "O0056",
+          "requested": 143,
+          "scrapped": 1,
+          "station": "S6"
+        },
+        {
+          "done": 332,
+          "limited_by": null,
+          "order": "O0057",
+          "requested": 334,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 269,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 270,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CARTON-L",
+          "po": "PO0120",
+          "qty": 100
+        },
+        {
+          "material": "ENCL-L",
+          "po": "PO0121",
+          "qty": 200
+        },
+        {
+          "material": "PCB-H",
+          "po": "PO0122",
+          "qty": 200
+        },
+        {
+          "material": "XFMR-L",
+          "po": "PO0123",
+          "qty": 100
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 15.5
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 136.5
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 87.8
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 240.2
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 136.5
+        }
+      },
+      "cost_so_far": 33926.36,
+      "day": 22,
+      "purchases": [],
+      "runs": [
+        {
+          "done": 1,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 1,
+          "scrapped": 0,
+          "station": "S2"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 192,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 193,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 3,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 3,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 191,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 192,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 30,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 30,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 2,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 2,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 242,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 244,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 31,
+          "limited_by": null,
+          "order": "O0050",
+          "requested": 31,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 241,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 242,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "CABLE-A",
+          "po": "PO0124",
+          "qty": 100
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0125",
+          "qty": 100
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 3.5
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 2.7
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 6.4
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 4.5
+        }
+      },
+      "cost_so_far": 34506.44,
+      "day": 23,
+      "purchases": [],
+      "runs": [
+        {
+          "done": 5,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 5,
+          "scrapped": 0,
+          "station": "S3"
+        },
+        {
+          "done": 6,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 6,
+          "scrapped": 0,
+          "station": "S4"
+        },
+        {
+          "done": 8,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 8,
+          "scrapped": 0,
+          "station": "S5"
+        },
+        {
+          "done": 9,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 9,
+          "scrapped": 0,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "DISPLAY",
+          "po": "PO0015",
+          "qty": 1500
+        },
+        {
+          "material": "CABLE-A",
+          "po": "PO0126",
+          "qty": 100
+        },
+        {
+          "material": "CARTON-L",
+          "po": "PO0127",
+          "qty": 100
+        },
+        {
+          "material": "ENCL-L",
+          "po": "PO0128",
+          "qty": 100
+        },
+        {
+          "material": "IC-SENS",
+          "po": "PO0129",
+          "qty": 400
+        },
+        {
+          "material": "PCB-B",
+          "po": "PO0130",
+          "qty": 300
+        },
+        {
+          "material": "PCB-H",
+          "po": "PO0131",
+          "qty": 200
+        },
+        {
+          "material": "XFMR-L",
+          "po": "PO0132",
+          "qty": 100
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 158.8
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 172.5
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 98.7
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 63.0
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 292.7
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 138.0
+        }
+      },
+      "cost_so_far": 34989.63,
+      "day": 24,
+      "purchases": [],
+      "runs": [
+        {
+          "done": 345,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 347,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 343,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 345,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 140,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 141,
+          "scrapped": 1,
+          "station": "S3"
+        },
+        {
+          "done": 139,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 140,
+          "scrapped": 1,
+          "station": "S4"
+        },
+        {
+          "done": 138,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 139,
+          "scrapped": 1,
+          "station": "S5"
+        },
+        {
+          "done": 340,
+          "limited_by": null,
+          "order": "O0058",
+          "requested": 343,
+          "scrapped": 3,
+          "station": "S5"
+        },
+        {
+          "done": 98,
+          "limited_by": null,
+          "order": "O0009",
+          "requested": 98,
+          "scrapped": 0,
+          "station": "S6"
+        },
+        {
+          "done": 137,
+          "limited_by": null,
+          "order": "O0052",
+          "requested": 138,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "arrivals": [
+        {
+          "material": "IC-WIFI",
+          "po": "PO0025",
+          "qty": 5500
+        }
+      ],
+      "capacity_used": {
+        "S1": {
+          "capacity": 480,
+          "used": 330.5
+        },
+        "S2": {
+          "capacity": 480,
+          "used": 416.7
+        },
+        "S3": {
+          "capacity": 720,
+          "used": 0
+        },
+        "S4": {
+          "capacity": 480,
+          "used": 0
+        },
+        "S5": {
+          "capacity": 720,
+          "used": 563.5
+        },
+        "S6": {
+          "capacity": 720,
+          "used": 314.5
+        }
+      },
+      "cost_so_far": 35250.31,
+      "day": 25,
+      "purchases": [],
+      "runs": [
+        {
+          "done": 433,
+          "limited_by": null,
+          "order": "O0041",
+          "requested": 435,
+          "scrapped": 2,
+          "station": "S1"
+        },
+        {
+          "done": 185,
+          "limited_by": null,
+          "order": "O0049",
+          "requested": 186,
+          "scrapped": 1,
+          "station": "S1"
+        },
+        {
+          "done": 431,
+          "limited_by": null,
+          "order": "O0041",
+          "requested": 433,
+          "scrapped": 2,
+          "station": "S2"
+        },
+        {
+          "done": 184,
+          "limited_by": null,
+          "order": "O0049",
+          "requested": 185,
+          "scrapped": 1,
+          "station": "S2"
+        },
+        {
+          "done": 427,
+          "limited_by": null,
+          "order": "O0041",
+          "requested": 431,
+          "scrapped": 4,
+          "station": "S5"
+        },
+        {
+          "done": 182,
+          "limited_by": null,
+          "order": "O0049",
+          "requested": 184,
+          "scrapped": 2,
+          "station": "S5"
+        },
+        {
+          "done": 425,
+          "limited_by": null,
+          "order": "O0041",
+          "requested": 427,
+          "scrapped": 2,
+          "station": "S6"
+        },
+        {
+          "done": 181,
+          "limited_by": null,
+          "order": "O0049",
+          "requested": 182,
+          "scrapped": 1,
+          "station": "S6"
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "purchase_spend_rm": 784990.0,
+  "projected_shortage_days": 3706,
+  "timings_ms": [
+    125.62,
+    110.48,
+    109.47,
+    91.93,
+    3209.59,
+    3577.99,
+    75.17,
+    6977.15,
+    5162.4,
+    9531.38,
+    3133.44,
+    3020.36,
+    6182.16,
+    2919.53,
+    5752.46,
+    3020.31,
+    108.33,
+    2529.28,
+    2464.26,
+    157.75,
+    93.19,
+    58.79,
+    80.87,
+    75.75,
+    54.41
+  ],
+  "validation_errors": 0,
+  "invalid_runs": 0,
+  "llm_model": "gpt-6-luna",
+  "llm_calls": 19,
+  "llm_cache_hits": 0,
+  "llm_fallbacks": 0,
+  "llm_retries": 0,
+  "hallucinations_rejected": 0,
+  "llm_duration_ms_total": 55750.96,
+  "llm_tokens": {
+    "input": 56954,
+    "output": 4267,
+    "cached": 56897
+  },
+  "facts": [
+    {
+      "day": 5,
+      "msg_id": "M0001",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.98,
+      "evidence": "Pacific Asia Components: due to port congestion in Port Klang, all shipments scheduled to arrive Day 6 (Mon 14 Dec) to Day 10 (Fri 18 Dec) are delayed by about 3 working days.",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "PACIFIC-ASIA",
+        "arrival_from": 6,
+        "arrival_to": 10,
+        "delay_days": 3,
+        "approximate": true
+      }
+    },
+    {
+      "day": 6,
+      "msg_id": "M0002",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.95,
+      "evidence": "S2 reflow oven: heater zone 3 fault overnight. Technician thinks about 2 days, waiting for spare part from supplier. Will update. Oven is DOWN.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S2",
+        "start_day": 6,
+        "loss_min_per_day": {
+          "6": 480,
+          "7": 480
+        },
+        "loss_range_days": [
+          1.0,
+          2.0
+        ],
+        "retrospective": false,
+        "already_fixed": false
+      }
+    },
+    {
+      "day": 8,
+      "msg_id": "M0003",
+      "type": "ecn",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "ECN-041: for GW300, replace IC-WIFI with IC-WIFI2 (supplier EOL). Effective production Day 14 (Thu 24 Dec).",
+      "superseded_by": null,
+      "payload": {
+        "ecn_id": "ECN-041",
+        "product": "GW300",
+        "effective_day": 14,
+        "remove_material": "IC-WIFI",
+        "add_material": "IC-WIFI2",
+        "add_qty": 1.0,
+        "add_station": "S1",
+        "inferred_fields": [
+          "add_qty",
+          "add_station"
+        ]
+      }
+    },
+    {
+      "day": 8,
+      "msg_id": "M0004",
+      "type": "yield_drop",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "Test: GW300 FCT yield dropping to about 92% due to a firmware issue. Expect 3 days (Day 8-10).",
+      "superseded_by": null,
+      "payload": {
+        "station": "S5",
+        "product": "GW300",
+        "scrap": 0.08,
+        "days": [
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "day": 9,
+      "msg_id": "M0005",
+      "type": "order_change",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "Sinar Grid Services reduce O0018 (RC500) from 290 to 170 pcs. Same due date.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0018",
+        "new_qty": 170,
+        "new_due": null,
+        "cancel": false
+      }
+    },
+    {
+      "day": 9,
+      "msg_id": "M0006",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "KL Trade: our delivery truck broke down, deliveries for Day 9-12 pushed 2 days.",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "KLTRADE",
+        "arrival_from": 9,
+        "arrival_to": 12,
+        "delay_days": 2,
+        "approximate": false
+      }
+    },
+    {
+      "day": 10,
+      "msg_id": "M0007",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.98,
+      "evidence": "URGENT from Sinar Grid Services: need 300 pcs Smart meter (SM900) by Day 13 (Wed 23 Dec). Order O0059 keyed in. Boleh squeeze in? Penalty is heavy if late.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0059",
+        "product": "SM900",
+        "qty": 300,
+        "due": 13,
+        "rush": true
+      }
+    },
+    {
+      "day": 10,
+      "msg_id": "M0008",
+      "type": "ecn",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "ECN-042: MC310 now needs 3 x IC-PWR per unit (was 2) after thermal test, from Day 12 (Tue 22 Dec) onwards.",
+      "superseded_by": null,
+      "payload": {
+        "ecn_id": "ECN-042",
+        "product": "MC310",
+        "effective_day": 12,
+        "remove_material": "IC-PWR",
+        "add_material": "IC-PWR",
+        "add_qty": 3.0,
+        "add_station": "S1",
+        "inferred_fields": [
+          "add_station"
+        ]
+      }
+    },
+    {
+      "day": 10,
+      "msg_id": "M0009",
+      "type": "quality_hold",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "QA: incoming lot of IC-MCU2 failed inspection, 400 pcs quarantined from stock today. Supplier to replace.",
+      "superseded_by": null,
+      "payload": {
+        "material": "IC-MCU2",
+        "qty": 400,
+        "day": 10,
+        "replacement_promised": true,
+        "replacement_day": null
+      }
+    },
+    {
+      "day": 11,
+      "msg_id": "M0010",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "URGENT from Sinar Grid Services: need 420 pcs Power supply (PS510) by Day 14 (Thu 24 Dec). Order O0060 keyed in.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0060",
+        "product": "PS510",
+        "qty": 420,
+        "due": 14,
+        "rush": true
+      }
+    },
+    {
+      "day": 12,
+      "msg_id": "M0011",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.98,
+      "evidence": "FYI yesterday ~2pm FCT tester #2 went offline, we lost around 6 hours of test capacity. Already fixed this morning.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S5",
+        "start_day": 11,
+        "loss_min_per_day": {
+          "11": 360
+        },
+        "loss_range_days": null,
+        "retrospective": true,
+        "already_fixed": true
+      }
+    },
+    {
+      "day": 13,
+      "msg_id": "M0012",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "URGENT from Bayu Controls: need 480 pcs Power supply (PS510) by Day 16 (Mon 28 Dec). Order O0061 keyed in. Boleh squeeze in? Penalty is heavy if late.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0061",
+        "product": "PS510",
+        "qty": 480,
+        "due": 16,
+        "rush": true
+      }
+    },
+    {
+      "day": 13,
+      "msg_id": "M0013",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "Pacific Asia: vessel omission, containers arriving between Day 14-20 slip roughly a week (5 working days).",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "PACIFIC-ASIA",
+        "arrival_from": 14,
+        "arrival_to": 20,
+        "delay_days": 5,
+        "approximate": true
+      }
+    },
+    {
+      "day": 14,
+      "msg_id": "M0014",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "520 SA700 must ship Day 17 (Tue 29 Dec). O0062 created, priority HIGH.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0062",
+        "product": "SA700",
+        "qty": 520,
+        "due": 17,
+        "rush": true
+      }
+    },
+    {
+      "day": 15,
+      "msg_id": "M0015",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.98,
+      "evidence": "Wave solder pump running weak, only half capacity for the next 3 days until the new pump arrives (maybe).",
+      "superseded_by": null,
+      "payload": {
+        "station": "S4",
+        "start_day": 15,
+        "loss_min_per_day": {
+          "15": 240,
+          "16": 240,
+          "17": 240
+        },
+        "loss_range_days": [
+          3.0,
+          4.0
+        ],
+        "retrospective": false,
+        "already_fixed": false
+      }
+    },
+    {
+      "day": 15,
+      "msg_id": "M0016",
+      "type": "ecn",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "ECN-043: LD200 switch to ENCL-M enclosure (bigger heat dissipation) effective Day 17 (Tue 29 Dec).",
+      "superseded_by": null,
+      "payload": {
+        "ecn_id": "ECN-043",
+        "product": "LD200",
+        "effective_day": 17,
+        "remove_material": "ENCL-S",
+        "add_material": "ENCL-M",
+        "add_qty": 1.0,
+        "add_station": "S6",
+        "inferred_fields": [
+          "add_qty",
+          "add_station"
+        ]
+      }
+    },
+    {
+      "day": 16,
+      "msg_id": "M0017",
+      "type": "yield_drop",
+      "status": "confirmed",
+      "confidence": 0.94,
+      "evidence": "AOI/reflow scrap up to ~6% on all boards Day 16-18, profile being tuned.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S2",
+        "product": null,
+        "scrap": 0.06,
+        "days": [
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "day": 18,
+      "msg_id": "M0018",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.98,
+      "evidence": "Pacific Asia: customs inspection hold, expect +4 days on everything arriving from Day 20.",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "PACIFIC-ASIA",
+        "arrival_from": 20,
+        "arrival_to": null,
+        "delay_days": 4,
+        "approximate": true
+      }
+    },
+    {
+      "day": 19,
+      "msg_id": "M0019",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.99,
+      "evidence": "S1 printer stencil cleaner broke down, line stopped. Tech says back tomorrow.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S1",
+        "start_day": 19,
+        "loss_min_per_day": {
+          "19": 480
+        },
+        "loss_range_days": null,
+        "retrospective": false,
+        "already_fixed": false
+      }
+    }
+  ]
+}

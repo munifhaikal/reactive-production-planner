@@ -1,0 +1,26 @@
+{% from "partials/ui.html" import theme_switch %}
+{% if user %}
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">K</span><span>Kenari Electronics<small>Production planner</small></span></div>
+  <nav class="nav-tabs" aria-label="Main">
+    <a href="/materials" class="{% if active_tab == 'materials' %}active{% endif %}"{% if active_tab == 'materials' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Materials</a>
+    <a href="/orders" class="{% if active_tab == 'orders' %}active{% endif %}"{% if active_tab == 'orders' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Order queue</a>
+    <a href="/stations" class="{% if active_tab == 'stations' %}active{% endif %}"{% if active_tab == 'stations' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l6 4V9l6 4V4h6v16zM7 16.5h.01M12 16.5h.01M17 16.5h.01"/></svg>Machine status</a>
+    <a href="/changes" class="{% if active_tab == 'changes' %}active{% endif %}"{% if active_tab == 'changes' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9 17.5 20 6.5"/></svg>Changes &amp; approvals{% if pending_approvals %}<span class="nav-count" title="Decisions waiting">{{ pending_approvals }}</span>{% endif %}</a>
+    <a href="/traces" class="{% if active_tab == 'traces' %}active{% endif %}"{% if active_tab == 'traces' %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>AI activity</a>
+  </nav>
+  {{ theme_switch() }}
+  <div class="side-foot">
+    <div><span class="muted">Signed in as</span><div class="who">{{ user.role }}</div></div>
+    <form action="/logout" method="post"><button type="submit" class="btn btn-sm btn-quiet">Sign out</button></form>
+  </div>
+</aside>
+<header class="status-strip top-header">
+  <span class="kpi-pill">Day <strong>{{ day|default("-") }}</strong> ({{ date_str|default("-") }})</span>
+  <span class="kpi-pill">Plan v{{ draft_version|default("-") }} <span class="badge {% if draft_status in ('approved','submitted') %}badge-ok{% elif draft_status == 'draft' %}badge-warn{% else %}badge-bad{% endif %}">{% if draft_status == 'draft' %}Needs approval{% elif draft_status == 'approved' %}Ready to submit{% else %}{{ draft_status|default("none")|capitalize }}{% endif %}</span></span>
+  <span class="kpi-pill">AI reader <span class="badge {% if ai_status == 'OK' %}badge-ok{% elif ai_status == 'Degraded' %}badge-warn{% else %}badge-info{% endif %}">{{ ai_status|default("OK") }}</span></span>
+  <span class="kpi-pill">Cost so far <strong>RM {{ "{:,.2f}".format(cost_so_far|default(0.0)) }}</strong></span>
+  <span class="kpi-pill">Clock <strong>{{ clock_mode|default("manual") }}</strong>{% if seconds_left is defined and seconds_left is not none %}<span id="hdr-countdown"> ({{ seconds_left }} s left)</span>{% endif %}</span>
+  {% if has_data %}<span class="strip-note" title="Run {{ run_id }}{% if timings_ms %}, planned in {{ timings_ms.get('total', 0) }} ms{% endif %}">Updated {{ freshness_sec }} s ago</span>{% endif %}
+</header>
+{% endif %}

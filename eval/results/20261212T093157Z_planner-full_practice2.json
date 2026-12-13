@@ -1,0 +1,423 @@
+{
+  "timestamp": "20261212T093157Z",
+  "client": "planner-full",
+  "scenario": "practice2.json",
+  "mode": "auto",
+  "practice_mode": false,
+  "report": {
+    "cost": {
+      "expedite": 23750.0,
+      "holding": 2450.31,
+      "late_penalty": 8150.0,
+      "obsolete": 0,
+      "overtime": 900.0,
+      "waste": 0.0
+    },
+    "day": 26,
+    "kpi": {
+      "idle_minutes_lost": 0,
+      "late_days": 34,
+      "on_time": 53,
+      "on_time_pct": 85.5,
+      "open_orders": 2,
+      "orders_done": 60,
+      "orders_total": 62,
+      "shortage_events": 0,
+      "shortage_units": 0
+    },
+    "scenario": "practice2",
+    "total_cost": 35250.31
+  },
+  "day_logs": [],
+  "purchase_spend_rm": 0.0,
+  "projected_shortage_days": 3704,
+  "timings_ms": [
+    188.11,
+    205.33,
+    171.21,
+    159.9,
+    164.98,
+    135.66,
+    140.43,
+    194.64,
+    153.01,
+    160.02,
+    149.08,
+    152.28,
+    169.66,
+    123.89,
+    138.26,
+    127.13,
+    97.77,
+    99.87,
+    80.03,
+    398.32,
+    429.57,
+    365.12,
+    75.94,
+    50.27,
+    48.84
+  ],
+  "validation_errors": 0,
+  "invalid_runs": 0,
+  "llm_model": "mock-gemini-3.5-flash-lite",
+  "llm_calls": 19,
+  "llm_cache_hits": 0,
+  "llm_fallbacks": 0,
+  "llm_retries": 0,
+  "hallucinations_rejected": 0,
+  "llm_duration_ms_total": 227.16,
+  "llm_tokens": {
+    "input": 23507,
+    "output": 1745,
+    "cached": 10569
+  },
+  "facts": [
+    {
+      "day": 5,
+      "msg_id": "M0001",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.82,
+      "evidence": "Pacific Asia Components: due to port congestion in Port Klang, all shipments scheduled to arrive Day 6 (Mon 14 Dec) to Day 10 (Fri 18 Dec) are delayed by about 3 working days.",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "PACIFIC-ASIA",
+        "arrival_from": 6,
+        "arrival_to": 10,
+        "delay_days": 3,
+        "approximate": true
+      }
+    },
+    {
+      "day": 6,
+      "msg_id": "M0002",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.88,
+      "evidence": "S2 reflow oven: heater zone 3 fault overnight. Technician thinks about 2 days, waiting for spare part from supplier. Will update. Oven is DOWN.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S2",
+        "start_day": 6,
+        "loss_min_per_day": {
+          "6": 480,
+          "7": 480
+        },
+        "loss_range_days": [
+          2.0,
+          3.0
+        ],
+        "retrospective": false,
+        "already_fixed": false
+      }
+    },
+    {
+      "day": 8,
+      "msg_id": "M0003",
+      "type": "ecn",
+      "status": "confirmed",
+      "confidence": 0.92,
+      "evidence": "ECN-041: for GW300, replace IC-WIFI with IC-WIFI2 (supplier EOL). Effective production Day 14 (Thu 24 Dec). Use up old IC-WIFI stock before then. IC-WIFI2 lead time is long, order ",
+      "superseded_by": null,
+      "payload": {
+        "ecn_id": "ECN-041",
+        "product": "GW300",
+        "effective_day": 14,
+        "remove_material": "IC-WIFI",
+        "add_material": "IC-WIFI2",
+        "add_qty": 1.0,
+        "add_station": "S1",
+        "inferred_fields": [
+          "add_station"
+        ]
+      }
+    },
+    {
+      "day": 8,
+      "msg_id": "M0004",
+      "type": "yield_drop",
+      "status": "confirmed",
+      "confidence": 0.9,
+      "evidence": "Test: GW300 FCT yield dropping to about 92% due to a firmware issue. Expect 3 days (Day 8-10).",
+      "superseded_by": null,
+      "payload": {
+        "station": "S5",
+        "product": "GW300",
+        "scrap": 0.08,
+        "days": [
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "day": 9,
+      "msg_id": "M0005",
+      "type": "order_change",
+      "status": "confirmed",
+      "confidence": 0.95,
+      "evidence": "Sinar Grid Services reduce O0018 (RC500) from 290 to 170 pcs. Same due date.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0018",
+        "new_qty": 170,
+        "new_due": null,
+        "cancel": false
+      }
+    },
+    {
+      "day": 9,
+      "msg_id": "M0006",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.88,
+      "evidence": "KL Trade: our delivery truck broke down, deliveries for Day 9-12 pushed 2 days.",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "KLTRADE",
+        "arrival_from": 9,
+        "arrival_to": 12,
+        "delay_days": 2,
+        "approximate": false
+      }
+    },
+    {
+      "day": 10,
+      "msg_id": "M0007",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.92,
+      "evidence": "URGENT from Sinar Grid Services: need 300 pcs Smart meter (SM900) by Day 13 (Wed 23 Dec). Order O0059 keyed in. Boleh squeeze in? Penalty is heavy if late.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0059",
+        "product": "SM900",
+        "qty": 300,
+        "due": 13,
+        "rush": true
+      }
+    },
+    {
+      "day": 10,
+      "msg_id": "M0008",
+      "type": "ecn",
+      "status": "confirmed",
+      "confidence": 0.92,
+      "evidence": "ECN-042: MC310 now needs 3 x IC-PWR per unit (was 2) after thermal test, from Day 12 (Tue 22 Dec) onwards.",
+      "superseded_by": null,
+      "payload": {
+        "ecn_id": "ECN-042",
+        "product": "MC310",
+        "effective_day": 12,
+        "remove_material": "IC-PWR",
+        "add_material": "IC-PWR",
+        "add_qty": 3.0,
+        "add_station": "S1",
+        "inferred_fields": [
+          "add_station"
+        ]
+      }
+    },
+    {
+      "day": 10,
+      "msg_id": "M0009",
+      "type": "quality_hold",
+      "status": "confirmed",
+      "confidence": 0.93,
+      "evidence": "QA: incoming lot of IC-MCU2 failed inspection, 400 pcs quarantined from stock today. Supplier to replace.",
+      "superseded_by": null,
+      "payload": {
+        "material": "IC-MCU2",
+        "qty": 400,
+        "day": 10,
+        "replacement_promised": true,
+        "replacement_day": null
+      }
+    },
+    {
+      "day": 11,
+      "msg_id": "M0010",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.92,
+      "evidence": "URGENT from Sinar Grid Services: need 420 pcs Power supply (PS510) by Day 14 (Thu 24 Dec). Order O0060 keyed in. Boleh squeeze in? Penalty is heavy if late.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0060",
+        "product": "PS510",
+        "qty": 420,
+        "due": 14,
+        "rush": true
+      }
+    },
+    {
+      "day": 12,
+      "msg_id": "M0011",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.9,
+      "evidence": "FYI yesterday ~2pm FCT tester #2 went offline, we lost around 6 hours of test capacity. Already fixed this morning.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S5",
+        "start_day": 11,
+        "loss_min_per_day": {
+          "11": 360
+        },
+        "loss_range_days": null,
+        "retrospective": true,
+        "already_fixed": true
+      }
+    },
+    {
+      "day": 13,
+      "msg_id": "M0012",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.92,
+      "evidence": "URGENT from Bayu Controls: need 480 pcs Power supply (PS510) by Day 16 (Mon 28 Dec). Order O0061 keyed in. Boleh squeeze in? Penalty is heavy if late.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0061",
+        "product": "PS510",
+        "qty": 480,
+        "due": 16,
+        "rush": true
+      }
+    },
+    {
+      "day": 13,
+      "msg_id": "M0013",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.82,
+      "evidence": "Pacific Asia: vessel omission, containers arriving between Day 14-20 slip roughly a week (5 working days). Sorry for the inconvenience.",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "PACIFIC-ASIA",
+        "arrival_from": 14,
+        "arrival_to": 20,
+        "delay_days": 5,
+        "approximate": true
+      }
+    },
+    {
+      "day": 14,
+      "msg_id": "M0014",
+      "type": "new_order",
+      "status": "confirmed",
+      "confidence": 0.92,
+      "evidence": "Sales: Bayu Controls very angry, line down. 520 SA700 must ship Day 17 (Tue 29 Dec). O0062 created, priority HIGH.",
+      "superseded_by": null,
+      "payload": {
+        "order_id": "O0062",
+        "product": "SA700",
+        "qty": 520,
+        "due": 17,
+        "rush": true
+      }
+    },
+    {
+      "day": 15,
+      "msg_id": "M0015",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.88,
+      "evidence": "Wave solder pump running weak, only half capacity for the next 3 days until the new pump arrives (maybe).",
+      "superseded_by": null,
+      "payload": {
+        "station": "S4",
+        "start_day": 15,
+        "loss_min_per_day": {
+          "15": 240,
+          "16": 240,
+          "17": 240
+        },
+        "loss_range_days": [
+          3.0,
+          4.0
+        ],
+        "retrospective": false,
+        "already_fixed": false
+      }
+    },
+    {
+      "day": 15,
+      "msg_id": "M0016",
+      "type": "ecn",
+      "status": "confirmed",
+      "confidence": 0.92,
+      "evidence": "ECN-043: LD200 switch to ENCL-M enclosure (bigger heat dissipation) effective Day 17 (Tue 29 Dec).",
+      "superseded_by": null,
+      "payload": {
+        "ecn_id": "ECN-043",
+        "product": "LD200",
+        "effective_day": 17,
+        "remove_material": "ENCL-S",
+        "add_material": "ENCL-M",
+        "add_qty": 1.0,
+        "add_station": "S6",
+        "inferred_fields": [
+          "add_station",
+          "add_qty"
+        ]
+      }
+    },
+    {
+      "day": 16,
+      "msg_id": "M0017",
+      "type": "yield_drop",
+      "status": "confirmed",
+      "confidence": 0.9,
+      "evidence": "AOI/reflow scrap up to ~6% on all boards Day 16-18, profile being tuned.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S2",
+        "product": null,
+        "scrap": 0.06,
+        "days": [
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "day": 18,
+      "msg_id": "M0018",
+      "type": "supplier_delay",
+      "status": "confirmed",
+      "confidence": 0.82,
+      "evidence": "Pacific Asia: customs inspection hold, expect +4 days on everything arriving from Day 20.",
+      "superseded_by": null,
+      "payload": {
+        "supplier": "PACIFIC-ASIA",
+        "arrival_from": 20,
+        "arrival_to": null,
+        "delay_days": 4,
+        "approximate": true
+      }
+    },
+    {
+      "day": 19,
+      "msg_id": "M0019",
+      "type": "breakdown",
+      "status": "confirmed",
+      "confidence": 0.88,
+      "evidence": "S1 printer stencil cleaner broke down, line stopped. Tech says back tomorrow.",
+      "superseded_by": null,
+      "payload": {
+        "station": "S1",
+        "start_day": 19,
+        "loss_min_per_day": {
+          "19": 480
+        },
+        "loss_range_days": null,
+        "retrospective": false,
+        "already_fixed": false
+      }
+    }
+  ]
+}

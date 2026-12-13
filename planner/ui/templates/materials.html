@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% from "partials/ui.html" import num, rm, replan %}
+{% block title %}Materials{% endblock %}
+{% block content %}
+{% set today = day if day is number else 0 %}
+<div class="page-head">
+  <div><h1>Materials</h1><p>What each part is needed for, what is on the way, and where it will run short.</p></div>
+  <div class="actions">
+    {% if shortage_only %}<a href="/materials" class="btn">Show all materials</a>{% else %}<a href="/materials?shortage_only=true" class="btn">Show shortages only</a>{% endif %}
+    {{ replan(user) }}
+  </div>
+</div>
+
+{% set soon = materials | selectattr('first_shortage_day', 'ne', none) | selectattr('first_shortage_day', 'le', today + 3) | list %}
+{% set buys = materials | selectattr('recs') | list %}
+{% set late = namespace(n=0) %}{% for m in materials %}{% for po in m.pos if po.delayed %}{% set late.n = late.n + 1 %}{% endfor %}{% endfor %}
+<div class="tiles">
+  <div class="tile"><span>Running short within 3 days</span><b>{{ soon | length }}</b><small>of {{ materials | length }} materials</small></div>
+  <div class="tile"><span>Late deliveries</span><b>{{ late.n }}</b><small>expected after the promised day</small></div>
+  <div class="tile"><span>Materials to buy today</span><b>{{ buys | length }}</b><small>in the current plan</small></div>
+</div>
+
+{% if chart_series %}
+<div class="card">
+  <h2>Projected stock: the five materials that run short first</h2>
+  <div class="chart-box"><canvas id="matChart" role="img" aria-label="Projected closing stock for the next 15 working days. The table below has the shortage days."></canvas></div>
+</div>
+<script>
+(function() {
+  const ctx = document.getElementById('matChart');
+  if (!ctx || typeof Chart === 'undefined') return;
+  const labels = {{ chart_labels | tojson }};
+  const series = {{ chart_series | tojson }};
+  const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const line = i => css('--series-' + (i + 1));
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.font.size = 13;
+  Chart.defaults.color = () => css('--muted');
+  const datasets = Object.entries(series).map(([k, vals], i) => ({
+    label: k, data: vals, borderColor: () => line(i), backgroundColor: () => line(i),
+    tension: 0, borderWidth: 2, pointRadius: 0, pointHoverRadius: 5
+  }));
+  const chart = new Chart(ctx, { type: 'line', data: { labels, datasets }, options: {
+    responsive: true, maintainAspectRatio: false, animation: { duration: 400 },
+    interaction: { mode: 'index', intersect: false },
+    plugins: { legend: { position: 'top', align: 'start', labels: { usePointStyle: true, pointStyle: 'line', boxWidth: 24, padding: 18 } } },
+    scales: {
+      x: { grid: { display: false }, border: { color: () => css('--control') } },
+      y: { border: { display: false }, ticks: { maxTicksLimit: 6 }, title: { display: true, text: 'Pieces in stock' },
+           grid: { color: c => css(c.tick.value === 0 ? '--zero' : '--grid') } }
+    } } });
+  document.addEventListener('themechange', () => chart.update('none'));
+})();
+</script>
+{% endif %}
+
+<div class="card flush table-scroll" tabindex="0" role="region" aria-label="Material table">
+  <table>
+    <thead>
+      <tr>
+        <th>Material</th><th class="num">In stock</th><th class="num" title="Needed for confirmed orders">Needed</th><th class="num" title="Extra need from the forecast">Forecast</th>
+        <th class="col-wide">On order</th><th>Runs short</th><th >Orders affected</th><th class="col-wide">Buy today</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for m in materials %}
+      {% if not shortage_only or m.first_shortage_day is not none %}
+      <tr>
+        <td><strong class="nowrap">{{ m.material }}</strong><div class="muted">{{ m.name }}<br/>{{ rm(m.unit_cost) }} each</div></td>
+        <td class="num">{{ num(m.opening_stock) }}</td>
+        <td class="num">{{ num(m.firm_need) }}</td>
+        <td class="num muted">{{ num(m.forecast_need) }}</td>
+        <td>
+          {% for po in m.pos %}
+          <div style="margin-bottom:6px;">
+            <span class="nowrap">{{ num(po.qty) }} pcs, Day {{ po.promised_day }}</span>
+            {% if po.delayed %}<span class="badge badge-warn">Now Day {{ po.estimated_day }}</span>{% endif %}
+            <div class="muted">{{ po.po_id }}, {{ po.supplier }}</div>
+            {% if po.delay_evidence %}<details><summary>Why it is late</summary><div class="quote">{{ po.delay_evidence | join('; ') }}</div></details>{% endif %}
+          </div>
+          {% else %}<span class="muted">Nothing</span>{% endfor %}
+        </td>
+        <td class="nowrap">
+          {% if m.first_shortage_day is none %}<span class="badge badge-ok">Covered</span>
+          {% else %}
+          <span class="badge {% if m.first_shortage_day <= today + 3 %}badge-bad{% elif m.first_shortage_day <= today + 8 %}badge-warn{% else %}badge-plain{% endif %}">Day {{ m.first_shortage_day }}</span>
+          <div class="muted">{{ num(m.first_shortage_qty) }} short</div>
+          {% endif %}
+        </td>
+        <td>{% if m.affected_orders | length > 3 %}<details><summary>{{ m.affected_orders | length }} orders</summary>{{ m.affected_orders | join(', ') }}</details>{% elif m.affected_orders %}{{ m.affected_orders | join(', ') }}{% else %}<span class="muted">None</span>{% endif %}</td>
+        <td>
+          {% for rec in m.recs %}
+          <div style="margin-bottom:6px;">
+            <strong>{{ num(rec.qty) }} pcs</strong>{% if rec.expedite %} <span class="badge badge-warn">Express</span><div class="muted">+{{ rm(rec.expedite_premium_rm) }}</div>{% endif %}
+            <div class="muted">{{ rec.supplier }}, arrives Day {{ rec.arrival_day }}</div>
+            <details><summary>Reason</summary><div class="muted">{{ rec.reason }}</div></details>
+          </div>
+          {% else %}<span class="muted">Nothing</span>{% endfor %}
+        </td>
+      </tr>
+      {% endif %}
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

@@ -1,0 +1,67 @@
+{
+  "timestamp": "20261209T043652Z",
+  "client": "planner-full",
+  "scenario": "practice2.json",
+  "mode": "auto",
+  "report": {
+    "cost": {
+      "expedite": 23750.0,
+      "holding": 2450.31,
+      "late_penalty": 8150.0,
+      "obsolete": 0,
+      "overtime": 900.0,
+      "waste": 0.0
+    },
+    "day": 26,
+    "kpi": {
+      "idle_minutes_lost": 0,
+      "late_days": 34,
+      "on_time": 53,
+      "on_time_pct": 85.5,
+      "open_orders": 2,
+      "orders_done": 60,
+      "orders_total": 62,
+      "shortage_events": 0,
+      "shortage_units": 0
+    },
+    "scenario": "practice2",
+    "total_cost": 35250.31
+  },
+  "day_logs": [],
+  "purchase_spend_rm": 0.0,
+  "projected_shortage_days": 3706,
+  "timings_ms": [
+    121.23,
+    207.89,
+    153.15,
+    201.06,
+    237.44,
+    161.99,
+    133.47,
+    173.77,
+    188.28,
+    184.37,
+    177.6,
+    123.37,
+    166.06,
+    133.74,
+    131.89,
+    113.54,
+    111.87,
+    124.91,
+    101.26,
+    97.88,
+    121.5,
+    77.12,
+    103.67,
+    97.41,
+    51.35
+  ],
+  "validation_errors": 0,
+  "invalid_runs": 0,
+  "llm_tokens": {
+    "input": 15332,
+    "output": 1745,
+    "cached": 6891
+  }
+}

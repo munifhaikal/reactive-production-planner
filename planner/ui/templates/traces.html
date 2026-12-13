@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "partials/ui.html" import num %}
+{% block title %}AI activity{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>AI activity</h1><p>Every message the AI read, with the time, tokens and checks for each call.</p></div>
+  <div class="actions"><a href="/api/traces.csv" class="btn">Download CSV</a></div>
+</div>
+<div class="tiles">
+  <div class="tile"><span>Estimated AI cost for this run</span><b>${{ "%.4f"|format(total_usd) }}</b><small>US dollars</small></div>
+  <div class="tile"><span>AI calls</span><b>{{ traces | length }}</b><small>one for each message</small></div>
+  <div class="tile"><span>Backup rules used</span><b>{{ traces | selectattr('fallback_used') | list | length }}</b><small>when the AI could not be used</small></div>
+</div>
+<div class="card flush table-scroll" tabindex="0" role="region" aria-label="AI calls">
+  <table>
+    <thead><tr><th>Day</th><th>Call</th><th>Model</th><th class="num">Tokens in</th><th class="num">Cached</th><th class="num">Tokens out</th><th class="num">Time</th><th>Check</th><th class="num">Retries</th></tr></thead>
+    <tbody>
+      {% for t in traces %}
+      <tr>
+        <td class="nowrap">Day {{ t.day }}</td><td><code>{{ t.trace_id }}</code></td><td class="nowrap">{{ t.model }}<div class="muted">{{ t.prompt_version }}</div></td>
+        <td class="num">{{ num(t.input_tokens) }}</td><td class="num">{{ num(t.cached_tokens) }}</td><td class="num">{{ num(t.output_tokens) }}</td>
+        <td class="num">{{ "%.1f"|format(t.duration_ms / 1000) }} s</td>
+        <td><span class="badge {% if t.fallback_used %}badge-warn{% else %}badge-ok{% endif %}">{% if t.validation == 'ok' %}Passed{% else %}{{ t.validation }}{% endif %}</span>{% if t.fallback_used %}<div class="muted">Backup rules used</div>{% endif %}</td>
+        <td class="num">{{ t.retries }}</td>
+      </tr>
+      {% else %}<tr><td colspan="9" class="empty">No AI calls yet.</td></tr>{% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

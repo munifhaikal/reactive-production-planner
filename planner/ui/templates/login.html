@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "partials/ui.html" import theme_switch %}
+{% block title %}Sign in{% endblock %}
+{% block content %}
+<div class="card login-box">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">K</span><span>Kenari Electronics<small>Production planner</small></span></div>
+  <h1 style="margin-bottom:20px;">Sign in</h1>
+  {% if error %}<p role="alert"><span class="badge badge-bad">{{ error }}</span></p>{% endif %}
+  <form method="post" action="/login">
+    <p><label for="username">Username</label><input type="text" id="username" name="username" required autocomplete="username" /></p>
+    <p><label for="password">Password</label><input type="password" id="password" name="password" required autocomplete="current-password" /></p>
+    <button type="submit" class="btn btn-primary">Sign in</button>
+  </form>
+  {{ theme_switch() }}
+  {% if practice_mode %}
+  <details style="margin-top:20px;">
+    <summary>Practice accounts</summary>
+    <p class="muted">Demo roles:<br/><code>viewer/viewer123</code> can read<br/><code>planner/planner123</code> can edit facts and replan<br/><code>approver/approver123</code> can approve and submit</p>
+  </details>
+  {% endif %}
+</div>
+{% endblock %}

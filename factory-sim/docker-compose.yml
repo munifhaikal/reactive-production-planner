@@ -1,0 +1,10 @@
+services:
+  factory:
+    build: .
+    ports:
+      - "8090:8090"
+    environment:
+      SCENARIO: /srv/scenarios/practice1.json
+      ALLOW_RESET: "1"
+      MODE: "manual"        # manual | auto
+      DAY_SECONDS: "1800"   # used when MODE=auto

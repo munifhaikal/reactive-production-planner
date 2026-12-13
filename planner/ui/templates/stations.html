@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% from "partials/ui.html" import num, replan, station_status %}
+{% block title %}Machine status{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>Machine status</h1><p>Which stations are running, how much time they have left, and what they will work on.</p></div>
+  <div class="actions">{{ replan(user) }}</div>
+</div>
+{% if stations %}
+<div class="card table-scroll">
+  <h2>Time available over the next 5 working days (minutes)</h2>
+  <table class="cap">
+    <thead><tr><th scope="col" style="width:220px;">Station</th>{% for l in days_labels %}<th scope="col" style="text-align:center;">{{ l }}{% if loop.first %} (today){% endif %}</th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for s in stations %}
+      <tr><th scope="row">{{ s.station }} {{ s.name }}</th>
+        {% for d in s.daily_5 %}<td class="{% if d.usable <= 0 %}none{% elif d.usable < d.base %}part{% else %}full{% endif %}">{{ num(d.usable) }}{% if d.usable <= 0 %} (down){% elif d.usable < d.base %} (reduced){% elif d.overtime %} (+{{ d.overtime }} overtime){% endif %}</td>{% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+<div class="grid-3">
+  {% for s in stations %}
+  <section class="card">
+    <div class="split"><h2>{{ s.station }} {{ s.name }}</h2>{{ station_status(s.status) }}</div>
+    {% if s.status != 'UP' %}
+    <p class="muted" style="margin-top:8px;">Estimated return to full capacity: {% if s.recovery_day %}Day {{ s.recovery_day }}{% elif s.has_recovery_estimate %}beyond this run{% else %}unknown{% endif %}</p>
+    {% endif %}
+    {% set used = (100 * s.planned_min / s.today_cap) if s.today_cap else 0 %}
+    <div class="meter" aria-hidden="true"><i style="width:{{ [used, 100]|min|round(1) }}%"></i></div>
+    <p><strong>{{ num(s.planned_min|round) }}</strong> of {{ num(s.today_cap) }} minutes planned today<br/><span class="muted">{{ num(s.remaining_min|round) }} free, {{ num(s.setups_min) }} for setup{% if s.today_ot %}, {{ s.today_ot }} overtime{% endif %}</span></p>
+    <div class="label">Today's run order</div>
+    <div class="chips">{% for r in s.runs %}<span class="chip"><b>{{ r.order }}</b> {{ num(r.qty) }}</span>{% else %}<span class="muted">Nothing planned</span>{% endfor %}</div>
+    {% if tomorrow_day %}
+    <div class="label">Tomorrow's Run Preview (Day {{ tomorrow_day }})</div>
+    <div class="chips">{% for r in s.tomorrow_runs %}<span class="chip"><b>{{ r.order }}</b> {{ num(r.qty) }}</span>{% else %}<span class="muted">Nothing planned</span>{% endfor %}</div>
+    {% endif %}
+    {% if s.linked_facts %}
+    <div class="label">Messages about this station</div>
+    {% for f in s.linked_facts %}<div class="quote">{{ f.evidence }}<div class="muted">Day {{ f.day }}, {{ f.status }}</div></div>{% endfor %}
+    {% endif %}
+    <details><summary>5-day detail</summary>
+      <div class="table-scroll"><table class="compact">
+        <thead><tr><th>Day</th><th class="num">Usable</th><th class="num">Lost</th><th class="num">Overtime</th><th class="num">Free</th></tr></thead>
+        <tbody>{% for d in s.daily_5 %}<tr><td>{{ d.day }}</td><td class="num">{{ num(d.usable) }}</td><td class="num">{{ d.loss }}{% if d.risk_loss > d.loss and d.day != day %}<div class="muted">up to {{ d.risk_loss }}</div>{% endif %}</td><td class="num">{{ d.overtime }}</td><td class="num">{% if d.remaining is none %}<span class="muted">Not planned</span>{% else %}{{ num(d.remaining) }}{% endif %}</td></tr>{% endfor %}</tbody>
+      </table></div>
+    </details>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

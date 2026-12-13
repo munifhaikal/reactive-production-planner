@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% from "partials/ui.html" import num, rm, replan, plain %}
+{% block title %}Changes and approvals{% endblock %}
+{% block content %}
+{% set can_decide = draft and user.role == 'approver' and draft.status != 'submitted' %}
+<div class="page-head">
+  <div><h1>Changes and approvals</h1><p>What happened since the last plan, what the new plan does about it, and the decisions that need a person.</p></div>
+  <div class="actions">
+    {{ replan(user) }}
+    {% if can_decide %}<button class="btn btn-primary" onclick="postAction('/api/submit/{{ draft.draft_id }}')">Submit plan</button>{% endif %}
+  </div>
+</div>
+
+{% if security_flags %}
+<div class="card alert">
+  <h2>Suspicious messages blocked</h2>
+  <ul class="feed">
+    {% for sf in security_flags %}<li><span class="badge badge-bad">{{ plain(sf.matched_pattern) }}</span> <span class="muted">Day {{ sf.day }}, message {{ sf.msg_id }}</span><div class="quote">{{ sf.excerpt }}</div></li>{% endfor %}
+  </ul>
+</div>
+{% endif %}
+
+<div class="grid-2">
+  <section class="card {% if pending_approvals %}flag{% endif %}">
+    <h2>Decisions for you</h2>
+    {% for item in (draft.approvals_needed if draft else []) %}
+    {% set dec = approvals.get(item.item_id) %}
+    <div class="decision">
+      <div class="split"><strong>{{ plain(item.kind) }}, {{ rm(item.cost_rm) }}</strong>
+        {% if dec %}<span class="badge {% if dec.decision == 'approve' %}badge-ok{% else %}badge-bad{% endif %}">{{ 'Approved' if dec.decision == 'approve' else 'Rejected' }} by {{ dec.actor }}</span>{% else %}<span class="badge badge-warn">Waiting</span>{% endif %}
+      </div>
+      <dl><dt>If approved</dt><dd>{{ item.with_action }}</dd><dt>If rejected</dt><dd>{{ item.without_action }}</dd><dt>Decide</dt><dd>{{ item.deadline }}</dd></dl>
+      {% if can_decide %}
+      <div class="actions">
+        <button class="btn btn-sm btn-primary" onclick="postAction('/api/approvals/{{ draft.draft_id }}/{{ item.item_id }}', {decision:'approve'}, true)">Approve</button>
+        <button class="btn btn-sm btn-danger" onclick="postAction('/api/approvals/{{ draft.draft_id }}/{{ item.item_id }}', {decision:'reject'}, true)">Reject</button>
+      </div>
+      {% endif %}
+    </div>
+    {% else %}<p class="empty">Nothing needs your decision right now.</p>{% endfor %}
+  </section>
+
+  <section class="card">
+    <h2>New plan compared with the last one</h2>
+    {% if draft and draft.diff %}
+    {% set d = draft.diff %}
+    <div class="tiles inner">
+      <div class="tile"><span>Late orders</span><b>{{ "%+d"|format(d.predicted_late_delta) if d.predicted_late_delta else 'No change' }}</b></div>
+      <div class="tile"><span>Predicted cost</span><b class="nowrap">{% if d.predicted_cost_delta_rm %}{{ '+' if d.predicted_cost_delta_rm > 0 else '-' }}RM {{ "{:,.0f}".format(d.predicted_cost_delta_rm|abs) }}{% else %}No change{% endif %}</b></div>
+      <div class="tile"><span>Production runs</span><b>{{ d.new_runs|length + d.changed_runs|length + d.removed_runs|length }}</b><small>{{ d.new_runs|length }} added, {{ d.changed_runs|length }} changed, {{ d.removed_runs|length }} removed</small></div>
+    </div>
+    {% if d.overtime_changes %}<p><span class="label">Overtime:</span> {% for st, ch in d.overtime_changes.items() %}{{ st }} from {{ ch.old }} to {{ ch.new }} minutes{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+    {% if d.purchase_changes %}
+    <details><summary>Purchase changes ({{ d.purchase_changes|length }})</summary>
+      <table class="compact"><tbody>
+        {% for pc in d.purchase_changes %}<tr><td>{{ pc.change|capitalize }}</td><td><strong>{{ pc.material }}</strong><div class="muted">{{ pc.supplier }}</div></td><td class="num">{% if pc.qty is defined %}{{ num(pc.qty) }} pcs{% else %}{{ num(pc.old_qty) }} to {{ num(pc.new_qty) }} pcs{% endif %}</td></tr>{% endfor %}
+      </tbody></table>
+    </details>
+    {% endif %}
+    {% else %}<p class="empty">There is no earlier plan to compare with yet.</p>{% endif %}
+  </section>
+</div>
+
+<section class="card">
+  <h2>Why the plan changed</h2>
+  {% if draft and draft.reasons %}
+  <ul class="feed">{% for r in draft.reasons %}{% set t = r.target.split(':') %}<li><span class="badge badge-info">{% if t|length > 1 %}{{ 'ECN' if t[0] == 'ecn' else t[0]|capitalize }} {{ t[1] }}{% else %}{{ plain(r.target) }}{% endif %}</span><div style="margin-top:7px;">{{ r.text }}</div></li>{% endfor %}</ul>
+  {% else %}<p class="empty">A routine day. Nothing unusual changed the plan.</p>{% endif %}
+</section>
+
+<div class="grid-2">
+  <section class="card">
+    <h2>What the AI read in the messages</h2>
+    <ul class="feed">
+      {% for f in facts %}
+      <li>
+        <div class="split"><span><strong>{{ 'Engineering change' if f.type == 'ecn' else plain(f.type) }}</strong> <span class="muted">Day {{ f.day }}, {{ f.source_msg_id }}</span></span>
+          <span class="badge {% if f.status == 'confirmed' %}badge-ok{% elif f.status == 'pending' %}badge-warn{% else %}badge-plain{% endif %}">{{ f.status|capitalize }}</span></div>
+        <div class="quote">{{ f.evidence }}</div>
+        <div class="muted">{{ "%.0f"|format(f.confidence * 100) }}% confident{% if f.uncertainty %}. {{ f.uncertainty }}{% endif %}</div>
+        {% if user.role in ('planner', 'approver') and f.status == 'pending' %}
+        <div class="actions" style="margin-top:10px;">
+          <button class="btn btn-sm btn-primary" onclick="postAction('/api/facts/{{ f.fact_id }}', {action:'confirm'}, true)">Confirm</button>
+          <button class="btn btn-sm btn-danger" onclick="postAction('/api/facts/{{ f.fact_id }}', {action:'reject'}, true)">Reject</button>
+        </div>
+        {% endif %}
+      </li>
+      {% else %}<li class="empty">No messages yet.</li>{% endfor %}
+    </ul>
+    {% if messages %}
+    <details style="margin-top:16px;"><summary>Source messages ({{ messages | length }})</summary>
+      <ul class="feed">{% for message in messages %}<li><span class="muted">{{ message.msg_id }}, Day {{ message.day }}, {{ message.sender }}, {{ message.channel }}</span><div>{{ message.text }}</div></li>{% endfor %}</ul>
+    </details>
+    {% endif %}
+  </section>
+
+  <section class="card">
+    <h2>Submitted plans</h2>
+    {% if submissions %}
+    <table class="compact">
+      <thead><tr><th>Day</th><th>Result</th><th class="num">Cost so far</th></tr></thead>
+      <tbody>
+        {% for s in submissions %}
+        <tr title="{{ s.draft_id }}"><td>Day {{ s.day }}</td>
+          <td><span class="badge {% if s.status in ('accepted', 'executed') %}badge-ok{% else %}badge-warn{% endif %}">{{ s.status|capitalize }}</span>{% if s.response and s.response.used_fallback %} <span class="badge badge-warn">Backup plan</span>{% endif %}</td>
+          <td class="num">{% if s.response and s.response.cost_so_far is defined %}{{ rm(s.response.cost_so_far) }}{% else %}-{% endif %}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% else %}<p class="empty">No plan has been submitted yet.</p>{% endif %}
+    <details style="margin-top:16px;"><summary>All plan versions ({{ draft_history|length }})</summary>
+      <table class="compact">
+        <thead><tr><th>Plan</th><th>Status</th><th class="num">Planning time</th></tr></thead>
+        <tbody>{% for d in draft_history %}<tr title="{{ d.draft_id }}"><td>Day {{ d.day }}, v{{ d.version }}</td><td><span class="badge badge-plain">{{ 'Replaced' if d.status == 'superseded' else d.status|capitalize }}</span></td><td class="num">{{ "%.2f"|format(d.timings_ms.get('total', 0) / 1000) }} s</td></tr>{% endfor %}</tbody>
+      </table>
+    </details>
+  </section>
+</div>
+{% endblock %}
