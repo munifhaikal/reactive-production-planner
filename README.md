@@ -1,4 +1,4 @@
-# Kenari Electronics — Reactive Material & Production Planner (Capstone 3)
+# Kenari Electronics — Reactive Material & Production Planner
 
 AI-assisted material replenishment and production scheduling system for **Kenari Electronics Sdn Bhd** (6 stations `S1`–`S6`, 10 products, 35 materials, 2 suppliers, 25 working days).
 
@@ -26,7 +26,7 @@ Without a key, the planner reads messages with simple rules instead of AI.
 
 ---
 
-## Submission materials
+## Project documents
 
 | Deliverable | Location |
 | --- | --- |
@@ -92,7 +92,7 @@ Open **http://127.0.0.1:8000** in a browser. Seeded demo accounts:
 
 ## 3. Running Live / Controls-Off Mode (`ALLOW_RESET=0`, `PRACTICE_MODE=0`)
 
-For the live assessment, set `SIM_URL` to the grader's simulator and use its supplied clock and scenario. With `LIVE_MODE=true` and `PRACTICE_MODE=false` in `.env`, `START.bat` starts the planner in live mode; the terminals below do the same by hand. The local simulator command below rehearses the same controls-off setup with the default practice data.
+For a live run, set `SIM_URL` to the running simulator and use its supplied clock and scenario. With `LIVE_MODE=true` and `PRACTICE_MODE=false` in `.env`, `START.bat` starts the planner in live mode; the terminals below do the same by hand. The local simulator command below rehearses the same controls-off setup with the default practice data.
 
 Before starting the planner, set a private random `SESSION_SECRET` of at least 32 characters in `.env`. Set `LIVE_APPROVER_PASSWORD` and the other live role passwords you plan to use (`LIVE_PLANNER_PASSWORD`, `LIVE_VIEWER_PASSWORD`). An unset role password disables that account when practice mode is off. The documented demo passwords work only in practice mode. Use a fresh `DB_PATH` for the assessment so the connection starts without practice approval and submission records.
 
@@ -110,7 +110,7 @@ $env:PRACTICE_MODE="false"; $env:LIVE_MODE="true"; .\.venv\Scripts\python.exe -m
 
 When `LIVE_MODE=true` / `PRACTICE_MODE=false`, the client blocks practice mutations and reads the clock embedded in `/briefing`. The app's practice injection route returns HTTP 403.
 
-### Assessment demo
+### Demo
 
 1. Sign in and show the Materials, Order Queue and Machine Status views. Trace a material from its original and revised PO date to the affected order. Open tomorrow's projected sequence to explain which work is expected to move.
 2. Open Changes & Approvals after a new message arrives. Show the evidence, the fact inferred from it, the draft comparison, and the displayed replan time.
